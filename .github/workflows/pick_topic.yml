@@ -1,0 +1,32 @@
+name: Pick Topic
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic_number:
+        description: "Topic number from Slack (1-5)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save selected topic
+        env:
+          TOPIC_NUMBER: ${{ inputs.topic_number }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+        run: |
+          pip install requests
+          python agents/pick_topic.py
+      - name: Commit state
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/selected.json
+          git commit -m "Topic selected" || echo "No changes"
+          git push
