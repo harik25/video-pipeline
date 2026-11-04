@@ -1,0 +1,44 @@
+{
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Claude Duet: the AI that works while you're away",
+      "angle": "Show how Anthropic's new proactive agent sends a morning summary, checks your apps all day, and keeps working in the cloud even when your phone is off.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://hackernoon.com/what-is-claude-duet-inside-anthropics-always-on-ai-assistant"
+    },
+    {
+      "rank": 2,
+      "title": "Claude Duet asks before it pays or signs",
+      "angle": "Explain the approval safeguards: Duet shows its plan and waits for your OK before sending messages, making payments, signing documents or deleting anything.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://www.inside.com.tw/article/42702-anthropic-claude-duet-proactive-ai-agent"
+    },
+    {
+      "rank": 3,
+      "title": "Claude Duet vs Meta Muse vs OpenAI dots",
+      "angle": "Quick comparison of the new wave of always-on personal agents and where Duet fits in.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://technews.tw/?p=1634600"
+    },
+    {
+      "rank": 4,
+      "title": "Claude Duet's hidden catch: usage limits",
+      "angle": "Duet is free in Pro and Max during the preview, but its background work counts against your plan limits, so here is what to watch.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://mixed-news.com/en/?p=38041"
+    },
+    {
+      "rank": 5,
+      "title": "Claude Duet connects to 6,000+ tools",
+      "angle": "Walk through how Duet reuses your Claude memory, skills and connected apps via the Claude Marketplace to manage your inbox and to-do list.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://yourstory.com/ai-story/claude-duet-ai-agent-to-do-list"
+    }
+  ]
+}
