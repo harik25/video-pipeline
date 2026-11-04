@@ -1,0 +1,88 @@
+name: Video Creator
+
+on:
+  workflow_dispatch:
+    inputs:
+      feedback:
+        description: "Empty for a first video, or describe changes (font size, colors, slower voice, scene text)"
+        required: false
+        default: ""
+      voice:
+        description: "Voice (Aria=US female, Guy=US male, Neerja=Indian female, Prabhat=Indian male)"
+        type: choice
+        default: keep-current
+        options:
+          - keep-current
+          - en-US-AriaNeural
+          - en-US-GuyNeural
+          - en-IN-NeerjaNeural
+          - en-IN-PrabhatNeural
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          pip install edge-tts pillow requests
+
+      - name: Work out video ID and version
+        run: |
+          jq -e '.approved_script_version' state/selected.json > /dev/null
+          VIDEO_ID=$(jq -r .video_id state/selected.json)
+          LAST=$(ls state/$VIDEO_ID/video_v*.mp4 2>/dev/null | sed -E 's/.*video_v([0-9]+)\.mp4/\1/' | sort -n | tail -1)
+          LAST=${LAST:-0}
+          echo "VIDEO_ID=$VIDEO_ID" >> $GITHUB_ENV
+          echo "PREV=$LAST" >> $GITHUB_ENV
+          echo "VERSION=$((LAST+1))" >> $GITHUB_ENV
+
+      - name: Build video plan
+        env:
+          VOICE: ${{ inputs.voice }}
+        run: python agents/build_plan.py
+
+      - name: Claude applies your feedback to the plan
+        if: inputs.feedback != ''
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            You are the Video Creator agent. Edit ONLY the file
+            state/${{ env.VIDEO_ID }}/video_plan_v${{ env.VERSION }}.json
+            to apply this feedback: ${{ inputs.feedback }}
+            Allowed changes: "voice", "rate" (e.g. "-10%" slower, "+10%" faster),
+            "font_scale" (1.0 is normal, 1.3 is bigger), and per scene "screen_text"
+            and "bg" (a list of two hex colors). Never change "narration" or the
+            number of scenes. If the feedback needs a narration change, leave the
+            file unchanged. Keep the JSON valid. Do not print anything long.
+          claude_args: |
+            --allowedTools "Read,Write,Edit"
+            --max-turns 8
+
+      - name: Render video
+        run: python agents/render_video.py
+
+      - name: Save video to repo
+        if: hashFiles(format('state/{0}/video_v{1}.mp4', env.VIDEO_ID, env.VERSION)) != ''
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state
+          git commit -m "Video v${{ env.VERSION }} for ${{ env.VIDEO_ID }}" || echo "No changes"
+          git push
+
+      - name: Post video to Slack
+        if: always()
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+        run: python agents/post_video.py
