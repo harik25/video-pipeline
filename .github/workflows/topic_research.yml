@@ -1,0 +1,31 @@
+name: Topic Research
+
+on:
+  schedule:
+    - cron: "30 11 * * *"   # 11:30 UTC = 5:00 PM IST
+  workflow_dispatch:
+    inputs:
+      focus:
+        description: "Optional focus, e.g. Claude and AI agents"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run topic researcher
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+          FOCUS: ${{ inputs.focus }}
+        run: python agents/topic_researcher.py
