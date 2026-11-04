@@ -14,7 +14,7 @@ def format_message(topics):
             f"{t['angle']}\n"
             f"<{t['source']}|Source>\n"
         )
-    lines.append("Topic selection comes in the next step.")
+    lines.append("To choose: GitHub > Actions > Pick Topic > Run workflow, then enter the number.")
     return "\n".join(lines)
 
 
