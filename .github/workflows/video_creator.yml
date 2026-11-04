@@ -32,6 +32,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-dejavu-core
+          ffmpeg -version | head -1
           pip install edge-tts pillow requests
 
       - name: Work out video ID and version
