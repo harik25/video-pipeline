@@ -1,0 +1,74 @@
+{
+  "titles": [
+    "Claude Duet vs Meta Muse vs OpenAI Dots",
+    "3 AI Agents That Work While You Sleep",
+    "Which Always-On AI Agent Wins?"
+  ],
+  "hook": "Three big AI companies just launched agents that work while you're away. Which one fits you?",
+  "narration": "Three big AI companies just launched agents that work while you're away. Which one fits you? Meta's Muse arrived September eighth. It's pitched as a personal agent for everyday errands. OpenAI showed Dots at DevDay on September twenty-ninth. They live inside ChatGPT, for Pro and Business users. Anthropic's Claude Duet is the newest. It opened as a research preview on October twenty-first. Duet runs on Opus 5.5 in its own cloud computer, handling email, calendar and side projects. It asks before sending, paying or deleting anything. Right now it's a waitlist for Pro and Max users in the US. So Duet leans toward work, Muse toward errands. Which would you hand your inbox to? Follow for more AI tool breakdowns.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "Three big AI companies just launched agents that work while you're away. Which one fits you?",
+      "visual": "Three glowing agent icons appearing one by one over a dark phone-style background",
+      "screen_text": "3 AI agents. Which wins?"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 6,
+      "narration": "Meta's Muse arrived September eighth. It's pitched as a personal agent for everyday errands.",
+      "visual": "Meta Muse logo with a calendar flipping to September 8 and a to-do list of errands",
+      "screen_text": "Meta Muse: Sept 8"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 7,
+      "narration": "OpenAI showed Dots at DevDay on September twenty-ninth. They live inside ChatGPT, for Pro and Business users.",
+      "visual": "ChatGPT-style chat window with small dots floating out as agents; DevDay date badge",
+      "screen_text": "OpenAI Dots: Sept 29"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 6,
+      "narration": "Anthropic's Claude Duet is the newest. It opened as a research preview on October twenty-first.",
+      "visual": "Claude Duet logo reveal with a 'Research Preview' badge and October 21 date",
+      "screen_text": "Claude Duet: Oct 21"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 10,
+      "narration": "Duet runs on Opus 5.5 in its own cloud computer, handling email, calendar and side projects. It asks before sending, paying or deleting anything.",
+      "visual": "Inbox and calendar icons flowing into a cloud computer, then an approval prompt popping up on a phone",
+      "screen_text": "Asks before acting"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 8,
+      "narration": "Right now it's a waitlist for Pro and Max users in the US. So Duet leans toward work, Muse toward errands.",
+      "visual": "Waitlist screen, then split comparison: Duet = Work briefcase, Muse = Errands bag",
+      "screen_text": "Duet: work. Muse: errands."
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 6,
+      "narration": "Which would you hand your inbox to? Follow for more AI tool breakdowns.",
+      "visual": "Overflowing email inbox with three agent icons and a Follow button animation",
+      "screen_text": "Which one? Follow!"
+    }
+  ],
+  "cta": "Which would you hand your inbox to? Follow for more AI tool breakdowns.",
+  "description": "Claude Duet, Meta Muse and OpenAI Dots are the new wave of always-on AI agents. Here's a quick look at when each launched and where Duet fits in. Details are from early coverage of research previews and may change.",
+  "tags": ["ClaudeDuet", "MetaMuse", "OpenAIDots", "AIagents", "Anthropic", "ChatGPT", "AItools", "automation", "shorts"],
+  "thumbnail_text": "Duet vs Muse vs Dots",
+  "estimated_duration_seconds": 48,
+  "sources": [
+    "https://technews.tw/?p=1634600",
+    "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d",
+    "https://www.eesel.ai/blog/claude-duet",
+    "https://chaseai.io/blog/claude-duet-explained",
+    "https://itdaily.com/news/software/claude-duet/",
+    "https://www.tomsguide.com/ai/meta-muse-vs-chatgpt-dots-i-compared-the-new-ai-agents-and-theyre-not-as-similar-as-they-look",
+    "https://www.datacamp.com/blog/openai-dots-vs-meta-muse"
+  ]
+}
