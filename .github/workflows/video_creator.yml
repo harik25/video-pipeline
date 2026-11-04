@@ -24,7 +24,7 @@ permissions:
 
 jobs:
   video:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -32,6 +32,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-dejavu-core
+          which ffmpeg ffprobe
           ffmpeg -version | head -1
           pip install edge-tts pillow requests
 
