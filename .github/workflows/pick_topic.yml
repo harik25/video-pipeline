@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       topic_number:
-        description: "Topic number from Slack (1-5)"
+        description: "Topic number from Slack (1-5 )"
         required: true
 
 permissions:
