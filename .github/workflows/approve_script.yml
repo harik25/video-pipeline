@@ -1,0 +1,33 @@
+name: Approve Script
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Script version to approve (leave empty for the latest)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Approve script
+        env:
+          VERSION: ${{ inputs.version }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+        run: |
+          pip install requests
+          python agents/approve_script.py
+      - name: Commit state
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/selected.json
+          git commit -m "Script approved" || echo "No changes"
+          git push
