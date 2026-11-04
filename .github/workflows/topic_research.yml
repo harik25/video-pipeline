@@ -12,20 +12,38 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   research:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+
+      - name: Set today's date
+        run: echo "TODAY=$(date +%F)" >> $GITHUB_ENV
+
+      - name: Claude researches topics
+        uses: anthropics/claude-code-action@v1
         with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - name: Run topic researcher
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Read the file prompts/researcher.md. Today's date is ${{ env.TODAY }}.
+            The focus is: ${{ inputs.focus || 'All AI trends' }}.
+            Follow those instructions and use web search to find real, current topics.
+            Do not print the JSON in your reply. Instead, save the final JSON
+            (the {"topics": [...]} object only) to a file named topics.json in the
+            current directory.
+          claude_args: |
+            --allowedTools "WebSearch,Read,Write"
+            --max-turns 15
+
+      - name: Post topics to Slack
+        if: always()
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
-          FOCUS: ${{ inputs.focus }}
-        run: python agents/topic_researcher.py
+        run: |
+          pip install requests
+          python agents/post_topics.py
