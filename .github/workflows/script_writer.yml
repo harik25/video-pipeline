@@ -1,0 +1,69 @@
+name: Script Writer
+
+on:
+  workflow_dispatch:
+    inputs:
+      feedback:
+        description: "Leave empty for a first draft, or describe the changes you want"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  script:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Work out video ID and version
+        run: |
+          VIDEO_ID=$(jq -r .video_id state/selected.json)
+          mkdir -p state/$VIDEO_ID
+          LAST=$(ls state/$VIDEO_ID/script_v*.json 2>/dev/null | sed -E 's/.*script_v([0-9]+)\.json/\1/' | sort -n | tail -1)
+          LAST=${LAST:-0}
+          echo "VIDEO_ID=$VIDEO_ID" >> $GITHUB_ENV
+          echo "PREV=$LAST" >> $GITHUB_ENV
+          echo "VERSION=$((LAST+1))" >> $GITHUB_ENV
+
+      - name: Claude writes the script
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            You are the Script Writer agent.
+            Read prompts/script.md for your instructions and state/selected.json for the approved topic.
+            Write version ${{ env.VERSION }} of the script and save it as
+            state/${{ env.VIDEO_ID }}/script_v${{ env.VERSION }}.json
+            Previous version number: ${{ env.PREV }} (0 means there is no previous version).
+            Feedback from the user: ${{ inputs.feedback }}
+            If the previous version is 0, write a fresh script.
+            If there is a previous version and feedback, read
+            state/${{ env.VIDEO_ID }}/script_v${{ env.PREV }}.json, change ONLY what the
+            feedback asks for, and keep everything else the same.
+            If there is a previous version but no feedback, write a fresh alternative.
+            Do not print the script in your reply. Only save the file.
+          claude_args: |
+            --allowedTools "WebSearch,Read,Write"
+            --max-turns 15
+
+      - name: Save script to repo
+        if: hashFiles(format('state/{0}/script_v{1}.json', env.VIDEO_ID, env.VERSION)) != ''
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state
+          git commit -m "Script v${{ env.VERSION }} for ${{ env.VIDEO_ID }}" || echo "No changes"
+          git push
+
+      - name: Post script to Slack
+        if: always()
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+        run: |
+          pip install requests
+          python agents/post_script.py
