@@ -10,12 +10,12 @@ import requests
 def research(focus: str) -> list[dict]:
     prompt = open("prompts/researcher.md").read()
     prompt = prompt.replace("{date}", date.today().isoformat()).replace("{focus}", focus)
+    prompt += "\n\nNote: web search is unavailable in this test run. Use your own knowledge."
 
     client = anthropic.Anthropic(max_retries=5)
     response = client.messages.create(
-        model="claude-sonnet-5-5",
-        max_tokens=3000,
-        tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}],
+        model="claude-haiku-5-5",
+        max_tokens=2000,
         messages=[{"role": "user", "content": prompt}],
     )
     text = "".join(b.text for b in response.content if b.type == "text")
