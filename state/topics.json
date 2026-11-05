@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "OpenAI now has an AI research intern",
-      "angle": "Altman says at DevDay that OpenAI has an AI research intern; explain what that means for automation of knowledge work.",
+      "title": "GPT-5.6 Sol, Terra and Luna explained",
+      "angle": "Quick breakdown of OpenAI's three GPT-5.6 models and which one beginners should use for coding, everyday work, or speed.",
       "potential": "High",
       "freshness": "Medium",
-      "source": "https://thenextweb.com/news/sam-altman-openai-ai-research-intern-devday-keynote"
+      "source": "https://www.cnbc.com/2026/07/09/open-ai-sam-altman-chatgpt-5-6-sol.html"
     },
     {
       "rank": 2,
-      "title": "Altman: AI will advance more in 6 months than in 2 years",
-      "angle": "Break down Altman's bold pace-of-progress claim and what beginners should do to keep up.",
+      "title": "Altman announces GPT-5.6 Sol launch on X",
+      "angle": "How Sam Altman's one-line X post 'GPT-5.6 sol launches thursday' kicked off the release, and what it means for builders.",
       "potential": "High",
       "freshness": "Medium",
-      "source": "https://cryptobriefing.com/sam-altman-ai-progress-six-months-two-years/"
+      "source": "https://x.com/sama/status/2074709023807664454"
     },
     {
       "rank": 3,
-      "title": "Altman: OpenAI won't IPO in 2026",
-      "angle": "Quick news explainer on why Altman calls the IPO timing ill-advised amid safety concerns.",
-      "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://aiweekly.co/alerts/altman-confirms-openai-wont-ipo-in-2026-calls-timing-ill-advised-amid-safety"
+      "title": "ChatGPT Workspace Agents",
+      "angle": "Show how teams can build and share autonomous AI agents inside ChatGPT to automate repeated work.",
+      "potential": "High",
+      "freshness": "Low",
+      "source": "https://www.neowin.net/amp/openai-launches-autonomous-workspace-agents-in-chatgpt/"
     },
     {
       "rank": 4,
-      "title": "Altman on preparing for extremely powerful AI models",
-      "angle": "Summarize Altman's warning about the rapid shift inside OpenAI as models become far more capable.",
+      "title": "GPT-5.6 was released in stages at the White House's request",
+      "angle": "Explain why OpenAI limited the first GPT-5.6 release to government-approved partners and what that means for AI access.",
       "potential": "Medium",
       "freshness": "Medium",
-      "source": "https://storyboard18.com/digital/sam-altman-flags-rapid-shift-at-openai-as-company-prepares-to-work-with-extremely-powerful-ai-models-88853.htm"
+      "source": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-readies-gpt-5-6-launch-as-white-house-lifts-restriction-request/"
     },
     {
       "rank": 5,
-      "title": "Altman: 'Entirely automating everything is not the future we want'",
-      "angle": "Explain OpenAI's third-phase vision and what human-in-the-loop automation means for professionals.",
+      "title": "Altman: OpenAI won't IPO in 2026",
+      "angle": "Short news explainer on why Altman called an IPO this year ill-advised, and what it signals about OpenAI's plans.",
       "potential": "Medium",
       "freshness": "Low",
-      "source": "https://techradar.com/pro/entirely-automating-everything-is-not-the-future-we-want-openai-ceo-sam-altman-lays-out-his-companys-vision-as-it-opens-a-third-phase-and-looks-to-build-technology-to-benefit-everyone"
+      "source": "https://aiweekly.co/alerts/altman-confirms-openai-wont-ipo-in-2026-calls-timing-ill-advised-amid-safety"
     }
   ]
 }
