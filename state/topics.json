@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Claude Duet: the AI agent that messages you first",
-      "angle": "Anthropic's new proactive agent works on your inbox and calendar while you're away and asks approval before paying, signing or deleting.",
+      "title": "OpenAI now has an AI research intern",
+      "angle": "Altman says at DevDay that OpenAI has an AI research intern; explain what that means for automation of knowledge work.",
       "potential": "High",
-      "freshness": "High",
-      "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
+      "freshness": "Medium",
+      "source": "https://thenextweb.com/news/sam-altman-openai-ai-research-intern-devday-keynote"
     },
     {
       "rank": 2,
-      "title": "Kimi K3.1 Pro: open-weight model with 1M context",
-      "angle": "Moonshot's new coding and agent model costs $2/$10 per million tokens, with open weights promised for Nov 4 (verify release status before filming).",
+      "title": "Altman: AI will advance more in 6 months than in 2 years",
+      "angle": "Break down Altman's bold pace-of-progress claim and what beginners should do to keep up.",
       "potential": "High",
-      "freshness": "High",
-      "source": "https://letsdatascience.com/news/moonshot-releases-kimi-k31-pro-api-open-weights-due-nov-4-786e160c"
+      "freshness": "Medium",
+      "source": "https://cryptobriefing.com/sam-altman-ai-progress-six-months-two-years/"
     },
     {
       "rank": 3,
-      "title": "Proactive AI agents vs. chatbots",
-      "angle": "Explain the shift from prompt-and-reply assistants to agents that act on their own, using Claude Duet as the example and the approval limits it keeps.",
+      "title": "Altman: OpenAI won't IPO in 2026",
+      "angle": "Quick news explainer on why Altman calls the IPO timing ill-advised amid safety concerns.",
       "potential": "Medium",
-      "freshness": "High",
-      "source": "https://www.vktr.com/ai-platforms/claude-duet-anthropic-previews-an-ai-agent-that-messages-you-first/"
+      "freshness": "Medium",
+      "source": "https://aiweekly.co/alerts/altman-confirms-openai-wont-ipo-in-2026-calls-timing-ill-advised-amid-safety"
     },
     {
       "rank": 4,
-      "title": "Voice agents and agent identity: November's startup trend",
-      "angle": "A quick look at the November 2026 roundup's themes of voice agents, agent identity tools and cheaper real-time hosting (single commentary source).",
+      "title": "Altman on preparing for extremely powerful AI models",
+      "angle": "Summarize Altman's warning about the rapid shift inside OpenAI as models become far more capable.",
       "potential": "Medium",
       "freshness": "Medium",
-      "source": "https://blog.mean.ceo/ai-product-launches-news-november-2026/"
+      "source": "https://storyboard18.com/digital/sam-altman-flags-rapid-shift-at-openai-as-company-prepares-to-work-with-extremely-powerful-ai-models-88853.htm"
     },
     {
       "rank": 5,
-      "title": "AI model release trackers disagree on the latest model",
-      "angle": "Late October brought Qwen3.6 27B, Kimi K3.1 Pro and Claude Duet, and trackers can't agree on what shipped last, so here is how to check official sources.",
+      "title": "Altman: 'Entirely automating everything is not the future we want'",
+      "angle": "Explain OpenAI's third-phase vision and what human-in-the-loop automation means for professionals.",
       "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://blog.mean.ceo/new-ai-model-releases-news-november-2026/"
+      "freshness": "Low",
+      "source": "https://techradar.com/pro/entirely-automating-everything-is-not-the-future-we-want-openai-ceo-sam-altman-lays-out-his-companys-vision-as-it-opens-a-third-phase-and-looks-to-build-technology-to-benefit-everyone"
     }
   ]
 }
