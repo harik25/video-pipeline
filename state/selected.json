@@ -8,6 +8,7 @@
     "freshness": "High",
     "source": "https://technews.tw/?p=1634600"
   },
-  "status": "SCRIPT_APPROVED",
-  "approved_script_version": 2
+  "status": "VIDEO_APPROVED",
+  "approved_script_version": 2,
+  "approved_video_version": 1
 }
