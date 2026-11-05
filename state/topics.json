@@ -1,0 +1,44 @@
+{
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Claude Duet: the AI agent that messages you first",
+      "angle": "Anthropic's new proactive agent app works in the background across your email and calendar and asks consent before paying, signing or deleting.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
+    },
+    {
+      "rank": 2,
+      "title": "Meta Muse: personal AI agent running your errands",
+      "angle": "Meta's Muse agent runs on its own cloud VM to handle schedules and multi-step tasks, and has passed 2.5M US downloads. Show what it does and how it compares.",
+      "potential": "High",
+      "freshness": "Medium",
+      "source": "https://www.thenationalnews.com/future/technology/2026/09/08/meta-muse-ai-agent/"
+    },
+    {
+      "rank": 3,
+      "title": "Kimi K3.1 Pro: open-weights model with 1M context",
+      "angle": "Moonshot's coding and agent model is priced well below the frontier labs, with open weights promised for Nov 4. Explain why that matters for builders.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://letsdatascience.com/news/moonshot-releases-kimi-k31-pro-api-open-weights-due-nov-4-786e160c"
+    },
+    {
+      "rank": 4,
+      "title": "Meta Muse Wonder and Wonder Full models",
+      "angle": "Meta's most capable agent models, released Oct 12, show the agent race is moving from demos to products.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://www.testingcatalog.com/meta-launches-muse-wonder-and-wonder-full-for-ai-agents.md"
+    },
+    {
+      "rank": 5,
+      "title": "Qwen3.6-27B: a small open model that beats a 397B one",
+      "angle": "A 27B open-weight model that runs locally and beats a model about 15x larger on coding benchmarks. Released in April, so it works as an evergreen local-AI pick.",
+      "potential": "Medium",
+      "freshness": "Low",
+      "source": "https://www.noqta.tn/en/news/alibaba-qwen-3-6-27b-coding-benchmark-2026"
+    }
+  ]
+}
