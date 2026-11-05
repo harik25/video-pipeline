@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Claude Duet: the AI that works while you're away",
-      "angle": "Show how Anthropic's new proactive agent sends a morning summary, checks your apps all day, and keeps working in the cloud even when your phone is off.",
+      "title": "Claude Duet: the AI agent that messages you first",
+      "angle": "Anthropic's new proactive agent works on your inbox and calendar while you're away and asks approval before paying, signing or deleting.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://hackernoon.com/what-is-claude-duet-inside-anthropics-always-on-ai-assistant"
+      "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
     },
     {
       "rank": 2,
-      "title": "Claude Duet asks before it pays or signs",
-      "angle": "Explain the approval safeguards: Duet shows its plan and waits for your OK before sending messages, making payments, signing documents or deleting anything.",
+      "title": "Kimi K3.1 Pro: open-weight model with 1M context",
+      "angle": "Moonshot's new coding and agent model costs $2/$10 per million tokens, with open weights promised for Nov 4 (verify release status before filming).",
       "potential": "High",
       "freshness": "High",
-      "source": "https://www.inside.com.tw/article/42702-anthropic-claude-duet-proactive-ai-agent"
+      "source": "https://letsdatascience.com/news/moonshot-releases-kimi-k31-pro-api-open-weights-due-nov-4-786e160c"
     },
     {
       "rank": 3,
-      "title": "Claude Duet vs Meta Muse vs OpenAI dots",
-      "angle": "Quick comparison of the new wave of always-on personal agents and where Duet fits in.",
+      "title": "Proactive AI agents vs. chatbots",
+      "angle": "Explain the shift from prompt-and-reply assistants to agents that act on their own, using Claude Duet as the example and the approval limits it keeps.",
       "potential": "Medium",
       "freshness": "High",
-      "source": "https://technews.tw/?p=1634600"
+      "source": "https://www.vktr.com/ai-platforms/claude-duet-anthropic-previews-an-ai-agent-that-messages-you-first/"
     },
     {
       "rank": 4,
-      "title": "Claude Duet's hidden catch: usage limits",
-      "angle": "Duet is free in Pro and Max during the preview, but its background work counts against your plan limits, so here is what to watch.",
+      "title": "Voice agents and agent identity: November's startup trend",
+      "angle": "A quick look at the November 2026 roundup's themes of voice agents, agent identity tools and cheaper real-time hosting (single commentary source).",
       "potential": "Medium",
-      "freshness": "High",
-      "source": "https://mixed-news.com/en/?p=38041"
+      "freshness": "Medium",
+      "source": "https://blog.mean.ceo/ai-product-launches-news-november-2026/"
     },
     {
       "rank": 5,
-      "title": "Claude Duet connects to 6,000+ tools",
-      "angle": "Walk through how Duet reuses your Claude memory, skills and connected apps via the Claude Marketplace to manage your inbox and to-do list.",
+      "title": "AI model release trackers disagree on the latest model",
+      "angle": "Late October brought Qwen3.6 27B, Kimi K3.1 Pro and Claude Duet, and trackers can't agree on what shipped last, so here is how to check official sources.",
       "potential": "Medium",
       "freshness": "Medium",
-      "source": "https://yourstory.com/ai-story/claude-duet-ai-agent-to-do-list"
+      "source": "https://blog.mean.ceo/new-ai-model-releases-news-november-2026/"
     }
   ]
 }
