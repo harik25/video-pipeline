@@ -1,9 +1,0 @@
-{
-  "duration": 60.2,
-  "resolution": "1080x1920",
-  "voice": "en-US-AriaNeural",
-  "size_mb": 2.3,
-  "warnings": [
-    "Longer than 60 seconds (60s)"
-  ]
-}
