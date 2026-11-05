@@ -1,0 +1,49 @@
+name: Publish to YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      privacy:
+        description: "Visibility after upload"
+        type: choice
+        default: private
+        options:
+          - private
+          - unlisted
+          - public
+      title_number:
+        description: "Which title option from the script (1-3)"
+        required: true
+        default: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install libraries
+        run: pip install google-api-python-client google-auth requests
+
+      - name: Upload to YouTube
+        env:
+          PRIVACY: ${{ inputs.privacy }}
+          TITLE_NUMBER: ${{ inputs.title_number }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+        run: python agents/publish_youtube.py
+
+      - name: Commit state
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/selected.json
+          git commit -m "YouTube upload recorded" || echo "No changes"
+          git push
