@@ -8,7 +8,10 @@
     "freshness": "High",
     "source": "https://technews.tw/?p=1634600"
   },
-  "status": "VIDEO_APPROVED",
+  "status": "UPLOADED",
   "approved_script_version": 2,
-  "approved_video_version": 1
+  "approved_video_version": 1,
+  "youtube_video_id": "wAx80icb1DU",
+  "youtube_url": "https://youtu.be/wAx80icb1DU",
+  "youtube_privacy": "private"
 }
