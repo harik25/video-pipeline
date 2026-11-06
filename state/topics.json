@@ -1,44 +1,7 @@
-{
-  "topics": [
-    {
-      "rank": 1,
-      "title": "GPT-6.1 Terra: cheaper, faster agents",
-      "angle": "Show what OpenAI's GPT-6.1 Terra (priced at $1/$5 per million tokens) changes for everyday users and builders of agents.",
-      "potential": "High",
-      "freshness": "High",
-      "source": "https://tooldirectory.ai/blog/ai-tools-news-october-2026"
-    },
-    {
-      "rank": 2,
-      "title": "Google Gemini 4 Argon and the restricted Carbon",
-      "angle": "Explain Gemini 4 Argon now open to users and why Gemini 4 Carbon is limited to vetted cyber defenders.",
-      "potential": "High",
-      "freshness": "High",
-      "source": "https://signaldrifts.substack.com/p/this-week-in-ai2"
-    },
-    {
-      "rank": 3,
-      "title": "Anthropic files for IPO",
-      "angle": "Quick breakdown of Anthropic's SEC filing (reported ticker ANT) and what it signals about the AI race.",
-      "potential": "High",
-      "freshness": "High",
-      "source": "https://note.com/coconut_1122_/n/n73f25e80ee06?hl=en"
-    },
-    {
-      "rank": 4,
-      "title": "Claude Duet: a proactive AI assistant",
-      "angle": "Demo the idea of an Opus 5.5-powered assistant that acts proactively instead of waiting for prompts.",
-      "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://tooldirectory.ai/blog/ai-tools-news-october-2026"
-    },
-    {
-      "rank": 5,
-      "title": "Cracks in the AI spending boom",
-      "angle": "Big Tech plans over $740B in AI capex while investors get nervous and startups like Ollie shut down; is the boom wobbling?",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/"
-    }
-  ]
-}
+{"topics":[
+{"rank":1,"title":"Claude Gets a Personal Finance Connector","angle":"Show how Era became the first personal finance connector in Claude's directory so you can ask Claude about your real money data.","potential":"High","freshness":"Medium","source":"https://financialit.net/news/personal-finance/era-becomes-first-personal-finance-connector-anthropics-claude-directory-and"},
+{"rank":2,"title":"Claude Money: Leaked Budgeting Feature","angle":"Reported Claude mobile app feature that tracks spending and recurring payments; explain what it might do (not officially announced).","potential":"High","freshness":"Medium","source":"https://androidauthority.com/claude-money-feature-3711188"},
+{"rank":3,"title":"Claude vs ChatGPT for Money Decisions","angle":"Quick comparison of 7 money decisions where Claude reportedly beats ChatGPT, from Social Security to banking.","potential":"High","freshness":"Medium","source":"https://www.gobankingrates.com/?p=3031250"},
+{"rank":4,"title":"Claude for Financial Advisors","angle":"Anthropic's launch for advisers (meeting prep, rebalancing, estate and tax review) and what it means for everyday investors.","potential":"Medium","freshness":"Medium","source":"https://www.wealthmanagement.com/artificial-intelligence/anthropic-launches-claude-for-financial-advisors"},
+{"rank":5,"title":"Claude Agents for Small Business Finance","angle":"How Claude finance agents and the Intuit partnership help small businesses with bookkeeping and finance tasks.","potential":"Medium","freshness":"Medium","source":"https://beancount.io/zh/blog/2026/08/13/anthropic-claude-ai-agents-small-business-finance-guide"}
+]}
