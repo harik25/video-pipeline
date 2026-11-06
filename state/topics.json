@@ -1,7 +1,44 @@
-{"topics":[
-{"rank":1,"title":"Claude Gets a Personal Finance Connector","angle":"Show how Era became the first personal finance connector in Claude's directory so you can ask Claude about your real money data.","potential":"High","freshness":"Medium","source":"https://financialit.net/news/personal-finance/era-becomes-first-personal-finance-connector-anthropics-claude-directory-and"},
-{"rank":2,"title":"Claude Money: Leaked Budgeting Feature","angle":"Reported Claude mobile app feature that tracks spending and recurring payments; explain what it might do (not officially announced).","potential":"High","freshness":"Medium","source":"https://androidauthority.com/claude-money-feature-3711188"},
-{"rank":3,"title":"Claude vs ChatGPT for Money Decisions","angle":"Quick comparison of 7 money decisions where Claude reportedly beats ChatGPT, from Social Security to banking.","potential":"High","freshness":"Medium","source":"https://www.gobankingrates.com/?p=3031250"},
-{"rank":4,"title":"Claude for Financial Advisors","angle":"Anthropic's launch for advisers (meeting prep, rebalancing, estate and tax review) and what it means for everyday investors.","potential":"Medium","freshness":"Medium","source":"https://www.wealthmanagement.com/artificial-intelligence/anthropic-launches-claude-for-financial-advisors"},
-{"rank":5,"title":"Claude Agents for Small Business Finance","angle":"How Claude finance agents and the Intuit partnership help small businesses with bookkeeping and finance tasks.","potential":"Medium","freshness":"Medium","source":"https://beancount.io/zh/blog/2026/08/13/anthropic-claude-ai-agents-small-business-finance-guide"}
-]}
+{
+  "topics": [
+    {
+      "rank": 1,
+      "title": "GPT-6 Astra: OpenAI's first 'Critical' cyber-risk model",
+      "angle": "Explain in 45 seconds what GPT-6 Astra can do (1M-token context, staged rollout) and why OpenAI restricted its full cyber tools to vetted partners.",
+      "potential": "High",
+      "freshness": "Medium",
+      "source": "https://www.constellationr.com/insights/news/openai-launches-gpt-6-astra"
+    },
+    {
+      "rank": 2,
+      "title": "Claude Opus 5.5: near-flagship AI at a lower price",
+      "angle": "Show how Anthropic's Opus 5.5 (Sept 22) reportedly matches Fable 5.1-level performance on most work at $4/$20 per million tokens, and what that means for everyday users.",
+      "potential": "High",
+      "freshness": "Medium",
+      "source": "https://technews.tw/2026/09/23/anthropic-upgrades-claude-with-new-opus-5-5-model/"
+    },
+    {
+      "rank": 3,
+      "title": "MCP vs A2A: the two standards connecting AI agents",
+      "angle": "Simple analogy: MCP gives agents tools, A2A lets agents talk to each other; both now sit under the Linux Foundation's Agentic AI Foundation.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/"
+    },
+    {
+      "rank": 4,
+      "title": "AI model releases in 2026 already exceed all of 2025",
+      "angle": "Quick-fire visual: a tracker logged about 190 models by late October 2026 versus 186 in all of 2025. How do you keep up?",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://blog.mean.ceo/new-ai-model-releases-news-november-2026/"
+    },
+    {
+      "rank": 5,
+      "title": "Enterprise AI agents now run multi-step business workflows",
+      "angle": "Show how big SaaS platforms are shipping agents that handle whole business processes, and what professionals should automate first.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
+    }
+  ]
+}
