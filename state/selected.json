@@ -8,7 +8,10 @@
     "freshness": "Medium",
     "source": "https://financialit.net/news/personal-finance/era-becomes-first-personal-finance-connector-anthropics-claude-directory-and"
   },
-  "status": "VIDEO_APPROVED",
+  "status": "UPLOADED",
   "approved_script_version": 1,
-  "approved_video_version": 1
+  "approved_video_version": 1,
+  "youtube_video_id": "lb3EV4kasos",
+  "youtube_url": "https://youtu.be/lb3EV4kasos",
+  "youtube_privacy": "public"
 }
