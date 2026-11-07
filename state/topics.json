@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GPT-6 Astra: OpenAI's first 'Critical' cyber-risk model",
-      "angle": "Explain in 45 seconds what GPT-6 Astra can do (1M-token context, staged rollout) and why OpenAI restricted its full cyber tools to vetted partners.",
+      "title": "Google Gemini 4 Carbon",
+      "angle": "Google's new Gemini 4 Carbon can reportedly work on complex coding and cybersecurity tasks for days, but access is limited at first.",
       "potential": "High",
-      "freshness": "Medium",
-      "source": "https://www.constellationr.com/insights/news/openai-launches-gpt-6-astra"
+      "freshness": "High",
+      "source": "https://signaldrifts.substack.com/p/this-week-in-ai2"
     },
     {
       "rank": 2,
-      "title": "Claude Opus 5.5: near-flagship AI at a lower price",
-      "angle": "Show how Anthropic's Opus 5.5 (Sept 22) reportedly matches Fable 5.1-level performance on most work at $4/$20 per million tokens, and what that means for everyday users.",
+      "title": "OpenAI GPT-6.1 Terra",
+      "angle": "OpenAI's faster GPT-6.1 Terra is built to use screens and computer apps, so show what a computer-using AI can do for you.",
       "potential": "High",
-      "freshness": "Medium",
-      "source": "https://technews.tw/2026/09/23/anthropic-upgrades-claude-with-new-opus-5-5-model/"
+      "freshness": "High",
+      "source": "https://aisearch.substack.com/p/gemini-4-carbon-anthropic-ipo-gpt"
     },
     {
       "rank": 3,
-      "title": "MCP vs A2A: the two standards connecting AI agents",
-      "angle": "Simple analogy: MCP gives agents tools, A2A lets agents talk to each other; both now sit under the Linux Foundation's Agentic AI Foundation.",
-      "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/"
+      "title": "Anthropic files for IPO",
+      "angle": "Anthropic has filed an S-1 to list on Nasdaq as ANT, so explain what an AI lab going public means for everyday users.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://note.com/coconut_1122_/n/n73f25e80ee06?hl=en"
     },
     {
       "rank": 4,
-      "title": "AI model releases in 2026 already exceed all of 2025",
-      "angle": "Quick-fire visual: a tracker logged about 190 models by late October 2026 versus 186 in all of 2025. How do you keep up?",
+      "title": "Meta buys Conductor for parallel coding agents",
+      "angle": "Meta acquired Conductor, a tool for running multiple coding agents in parallel, so cover why teams of AI agents are the new trend.",
       "potential": "Medium",
       "freshness": "High",
-      "source": "https://blog.mean.ceo/new-ai-model-releases-news-november-2026/"
+      "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-6-2026"
     },
     {
       "rank": 5,
-      "title": "Enterprise AI agents now run multi-step business workflows",
-      "angle": "Show how big SaaS platforms are shipping agents that handle whole business processes, and what professionals should automate first.",
+      "title": "Microsoft Execution Containers for AI agents",
+      "angle": "Microsoft made Execution Containers generally available to fence in what AI agents can touch, so explain why agent security matters now.",
       "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
+      "freshness": "High",
+      "source": "https://microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026"
     }
   ]
 }
