@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Google Gemini 4 Carbon",
-      "angle": "Google's new Gemini 4 Carbon can reportedly work on complex coding and cybersecurity tasks for days, but access is limited at first.",
+      "title": "OpenAI GPT-5.6 and its 1.5M-token context",
+      "angle": "Explain in 45 seconds what a 1.5M-token context window lets you do, such as feeding in whole codebases or books, and who should care.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://signaldrifts.substack.com/p/this-week-in-ai2"
+      "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
     },
     {
       "rank": 2,
-      "title": "OpenAI GPT-6.1 Terra",
-      "angle": "OpenAI's faster GPT-6.1 Terra is built to use screens and computer apps, so show what a computer-using AI can do for you.",
+      "title": "Supervise AI agents from your phone (DigitalOcean Cuttlefish)",
+      "angle": "Show how a new iPhone app lets you watch live agent sessions and approve, deny or stop tool calls remotely.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://aisearch.substack.com/p/gemini-4-carbon-anthropic-ipo-gpt"
+      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
       "rank": 3,
-      "title": "Anthropic files for IPO",
-      "angle": "Anthropic has filed an S-1 to list on Nasdaq as ANT, so explain what an AI lab going public means for everyday users.",
-      "potential": "High",
+      "title": "November 2026 model releases roundup",
+      "angle": "Quick-fire roundup of this month's launches (Kimi K3.1 Pro open weights, SWE-2 Flash, GPT-6 Cyber) with a note that trackers disagree, so viewers should check the official sources.",
+      "potential": "Medium",
       "freshness": "High",
-      "source": "https://note.com/coconut_1122_/n/n73f25e80ee06?hl=en"
+      "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 4,
-      "title": "Meta buys Conductor for parallel coding agents",
-      "angle": "Meta acquired Conductor, a tool for running multiple coding agents in parallel, so cover why teams of AI agents are the new trend.",
+      "title": "Cloudflare shows which AI agents visit your website",
+      "angle": "Explain that site owners can now see agent traffic and set different access rules for agents acting on behalf of real people.",
       "potential": "Medium",
       "freshness": "High",
-      "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-6-2026"
+      "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
     },
     {
       "rank": 5,
-      "title": "Microsoft Execution Containers for AI agents",
-      "angle": "Microsoft made Execution Containers generally available to fence in what AI agents can touch, so explain why agent security matters now.",
+      "title": "Google Cloud's multi-step work agent",
+      "angle": "Describe the limited-preview agent that writes code, drafts documents and generates images while handling multi-step assignments, and what it means for office workers.",
       "potential": "Medium",
-      "freshness": "High",
-      "source": "https://microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026"
+      "freshness": "Medium",
+      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
     }
   ]
 }
