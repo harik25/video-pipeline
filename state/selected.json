@@ -8,6 +8,7 @@
     "freshness": "High",
     "source": "https://www.nocode.mba/ai-release-tracker/2026/11"
   },
-  "status": "SCRIPT_APPROVED",
-  "approved_script_version": 1
+  "status": "VIDEO_APPROVED",
+  "approved_script_version": 1,
+  "approved_video_version": 1
 }
