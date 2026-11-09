@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GPT-6 Cyber and GPT-Image 2.6 land at OpenAI",
-      "angle": "Quick rundown of OpenAI's two newest releases this week and what beginners can actually try.",
+      "title": "GPT-6 Cyber and GPT-Image 2.6 from OpenAI",
+      "angle": "Quick rundown of OpenAI's early-November releases: a new image model and a security-focused GPT-6 Cyber, and what each means for everyday users.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://www.nocode.mba/ai-release-tracker/2026/11"
+      "source": "https://essamamdani.com/blog/ai-model-releases-november-2026"
     },
     {
       "rank": 2,
-      "title": "Kimi K3.1 Pro goes open weights",
-      "angle": "A powerful open-weights model you can run or build on for free, and why that matters for AI enthusiasts.",
+      "title": "GitHub Copilot cloud sessions follow you across devices",
+      "angle": "Show how a Copilot coding session now persists in the cloud so you can start on a laptop and continue elsewhere.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://aiagentstore.ai/ai-agent-news/2026-november"
     },
     {
       "rank": 3,
-      "title": "SWE-2 Flash: a new coding-agent model",
-      "angle": "Show how the new Cognition coding-agent model speeds up building software for pros and vibe coders.",
+      "title": "Monitor your AI agents from your phone (DigitalOcean Cuttlefish)",
+      "angle": "Demo the idea of approving or denying agent tool calls and stopping runs from an iPhone app, and why human-in-the-loop control matters.",
       "potential": "Medium",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
       "rank": 4,
-      "title": "Supervise your AI agents from your iPhone",
-      "angle": "DigitalOcean's Cuttlefish lets you approve or stop agent tool calls remotely, a look at the human-in-the-loop trend.",
+      "title": "Cloudflare lets sites see and control personal AI agents",
+      "angle": "Explain how websites can now identify AI agents browsing on behalf of people and set different access rules, and what that means for agent users.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
     },
     {
       "rank": 5,
-      "title": "Voice agents and agent identity are November's big AI trends",
-      "angle": "Explain why websites like Cloudflare now track agents acting on your behalf and what it means for automation.",
+      "title": "Kimi K3.1 Pro open weights",
+      "angle": "Spotlight the open-weight Kimi K3.1 Pro release and what open models mean for people who want to run capable AI themselves.",
       "potential": "Medium",
       "freshness": "Medium",
-      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
+      "source": "https://thursdai.news/releases/2026-11"
     }
   ]
 }
