@@ -1,17 +1,12 @@
 {
-  "video_id": "YT_20261106_1041",
+  "video_id": "YT_20261109_0607",
   "topic": {
     "rank": 1,
-    "title": "Claude Gets a Personal Finance Connector",
-    "angle": "Show how Era became the first personal finance connector in Claude's directory so you can ask Claude about your real money data.",
+    "title": "GPT-6 Cyber and GPT-Image 2.6 land at OpenAI",
+    "angle": "Quick rundown of OpenAI's two newest releases this week and what beginners can actually try.",
     "potential": "High",
-    "freshness": "Medium",
-    "source": "https://financialit.net/news/personal-finance/era-becomes-first-personal-finance-connector-anthropics-claude-directory-and"
+    "freshness": "High",
+    "source": "https://www.nocode.mba/ai-release-tracker/2026/11"
   },
-  "status": "UPLOADED",
-  "approved_script_version": 1,
-  "approved_video_version": 1,
-  "youtube_video_id": "lb3EV4kasos",
-  "youtube_url": "https://youtu.be/lb3EV4kasos",
-  "youtube_privacy": "public"
+  "status": "TOPIC_APPROVED"
 }
