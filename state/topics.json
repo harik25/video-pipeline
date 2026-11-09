@@ -2,40 +2,40 @@
   "topics": [
     {
       "rank": 1,
-      "title": "OpenAI GPT-5.6 and its 1.5M-token context",
-      "angle": "Explain in 45 seconds what a 1.5M-token context window lets you do, such as feeding in whole codebases or books, and who should care.",
+      "title": "GPT-6 Cyber and GPT-Image 2.6 land at OpenAI",
+      "angle": "Quick rundown of OpenAI's two newest releases this week and what beginners can actually try.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
+      "source": "https://www.nocode.mba/ai-release-tracker/2026/11"
     },
     {
       "rank": 2,
-      "title": "Supervise AI agents from your phone (DigitalOcean Cuttlefish)",
-      "angle": "Show how a new iPhone app lets you watch live agent sessions and approve, deny or stop tool calls remotely.",
+      "title": "Kimi K3.1 Pro goes open weights",
+      "angle": "A powerful open-weights model you can run or build on for free, and why that matters for AI enthusiasts.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
+      "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 3,
-      "title": "November 2026 model releases roundup",
-      "angle": "Quick-fire roundup of this month's launches (Kimi K3.1 Pro open weights, SWE-2 Flash, GPT-6 Cyber) with a note that trackers disagree, so viewers should check the official sources.",
+      "title": "SWE-2 Flash: a new coding-agent model",
+      "angle": "Show how the new Cognition coding-agent model speeds up building software for pros and vibe coders.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 4,
-      "title": "Cloudflare shows which AI agents visit your website",
-      "angle": "Explain that site owners can now see agent traffic and set different access rules for agents acting on behalf of real people.",
+      "title": "Supervise your AI agents from your iPhone",
+      "angle": "DigitalOcean's Cuttlefish lets you approve or stop agent tool calls remotely, a look at the human-in-the-loop trend.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
     },
     {
       "rank": 5,
-      "title": "Google Cloud's multi-step work agent",
-      "angle": "Describe the limited-preview agent that writes code, drafts documents and generates images while handling multi-step assignments, and what it means for office workers.",
+      "title": "Voice agents and agent identity are November's big AI trends",
+      "angle": "Explain why websites like Cloudflare now track agents acting on your behalf and what it means for automation.",
       "potential": "Medium",
       "freshness": "Medium",
       "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
