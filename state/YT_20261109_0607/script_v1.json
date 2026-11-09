@@ -1,0 +1,72 @@
+{
+  "titles": [
+    "OpenAI's 2 New Releases You Should Know",
+    "GPT-6 Cyber + Images 2.6 in 50 Seconds",
+    "OpenAI Just Dropped Two Big Updates"
+  ],
+  "hook": "OpenAI just dropped two new things, and only one is for you.",
+  "narration": "OpenAI just dropped two new things, and only one is for you. First, GPT-6 Cyber. It's a model built for security research. Its job is helping find and fix software vulnerabilities. It's aimed at security pros, not everyday chat. Second, Images 2.6. This one is for everyone. It's rolling out in ChatGPT, Codex, and the API. In the API, you get two models. Flare is tuned for speed. Sunburst is tuned for quality. So here's a simple way to try it. Open ChatGPT and describe a poster for your next meeting. Then ask for a change, like a new color or headline. That's it. Which one will you test first? Follow for more AI tool updates.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "OpenAI just dropped two new things, and only one is for you.",
+      "visual": "Bold OpenAI-style logo animation splitting into two cards, vertical layout",
+      "screen_text": "2 new OpenAI releases"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 10,
+      "narration": "First, GPT-6 Cyber. It's a model built for security research. Its job is helping find and fix software vulnerabilities.",
+      "visual": "Dark screen with code lines and a shield icon highlighting a bug being fixed",
+      "screen_text": "GPT-6 Cyber"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 6,
+      "narration": "It's aimed at security pros, not everyday chat.",
+      "visual": "Person at a security dashboard, then a casual chat window crossed out",
+      "screen_text": "Made for security pros"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 10,
+      "narration": "Second, Images 2.6. This one is for everyone. It's rolling out in ChatGPT, Codex, and the API.",
+      "visual": "Colorful image generation montage with ChatGPT, Codex and API labels appearing",
+      "screen_text": "Images 2.6 for everyone"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 8,
+      "narration": "In the API, you get two models. Flare is tuned for speed. Sunburst is tuned for quality.",
+      "visual": "Split screen: Flare with lightning bolt, Sunburst with sparkle",
+      "screen_text": "Flare = speed. Sunburst = quality"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 11,
+      "narration": "So here's a simple way to try it. Open ChatGPT and describe a poster for your next meeting. Then ask for a change, like a new color or headline.",
+      "visual": "Screen recording style: typing a prompt, poster appears, then gets recolored",
+      "screen_text": "Try: poster for your meeting"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 5,
+      "narration": "That's it. Which one will you test first? Follow for more AI tool updates.",
+      "visual": "Two cards side by side with a follow button animation",
+      "screen_text": "Follow for AI updates"
+    }
+  ],
+  "cta": "Which one will you test first? Follow for more AI tool updates.",
+  "description": "OpenAI released two new things: GPT-6 Cyber, a model for security research, and Images 2.6, the newest image model in ChatGPT, Codex and the API. Here is a quick rundown and one easy way to try Images 2.6 today.",
+  "tags": ["OpenAI", "GPT-6 Cyber", "Images 2.6", "ChatGPT", "AI tools", "AI news", "image generation", "shorts"],
+  "thumbnail_text": "OpenAI's 2 New Drops",
+  "estimated_duration_seconds": 55,
+  "sources": [
+    "https://www.nocode.mba/ai-release-tracker/2026/11",
+    "https://cryptobriefing.com/openai-images-2-6-global-rollout-chatgpt-codex/",
+    "https://aiwiki.ai/wiki/gpt_image_2_6",
+    "https://itdaily.com/news/security/openai-gpt-6-cyber/",
+    "https://www.fortune.com/2026/09/24/openai-launching-gpt-6-cyber-model-and-security-product-devday/"
+  ]
+}
