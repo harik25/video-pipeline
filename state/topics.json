@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GPT-6 Cyber and GPT-Image 2.6 from OpenAI",
-      "angle": "Quick rundown of OpenAI's early-November releases: a new image model and a security-focused GPT-6 Cyber, and what each means for everyday users.",
+      "title": "Anthropic's proactive AI agent",
+      "angle": "AI agents that start tasks on their own instead of waiting for your prompt, and what that means for your workday.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://essamamdani.com/blog/ai-model-releases-november-2026"
+      "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
     },
     {
       "rank": 2,
-      "title": "GitHub Copilot cloud sessions follow you across devices",
-      "angle": "Show how a Copilot coding session now persists in the cloud so you can start on a laptop and continue elsewhere.",
+      "title": "Kimi K3.1 Pro open weights",
+      "angle": "A powerful open-weights model dropped this week, so here is what it means for free, self-hostable AI.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://aiagentstore.ai/ai-agent-news/2026-november"
+      "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 3,
-      "title": "Monitor your AI agents from your phone (DigitalOcean Cuttlefish)",
-      "angle": "Demo the idea of approving or denying agent tool calls and stopping runs from an iPhone app, and why human-in-the-loop control matters.",
+      "title": "Microsoft Copilot Cowork vs Google Gemini for Workspace",
+      "angle": "Two big-tech office agents launched within a day of each other, so which one actually finishes tasks for you?",
+      "potential": "High",
+      "freshness": "Medium",
+      "source": "https://venturebeat.com/ai/google-upgrades-gemini-for-workspace-allowing-it-to-pull-data-from-multiple"
+    },
+    {
+      "rank": 4,
+      "title": "Control your AI agents from your iPhone",
+      "angle": "DigitalOcean's Cuttlefish lets you supervise running AI agents from your phone, so here is a quick look at how it works.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
-      "rank": 4,
-      "title": "Cloudflare lets sites see and control personal AI agents",
-      "angle": "Explain how websites can now identify AI agents browsing on behalf of people and set different access rules, and what that means for agent users.",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
-    },
-    {
       "rank": 5,
-      "title": "Kimi K3.1 Pro open weights",
-      "angle": "Spotlight the open-weight Kimi K3.1 Pro release and what open models mean for people who want to run capable AI themselves.",
+      "title": "Apple Creator Studio gets AI assistants",
+      "angle": "Pages, Numbers and Keynote now have AI helpers for slides, text and spreadsheets, and here is what they can do.",
       "potential": "Medium",
       "freshness": "Medium",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://www.techrepublic.com/article/news-apple-creator-studio-ai-assistants/"
     }
   ]
 }
