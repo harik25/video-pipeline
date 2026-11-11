@@ -1,0 +1,20 @@
+{
+  "titles": ["Claude Duet: The AI That Works While You're Away", "Anthropic's New Agent Messages YOU First", "This AI Agent Handles Your Inbox While You Sleep"],
+  "hook": "What if your AI kept working after you closed the app?",
+  "narration": "What if your AI kept working after you closed the app? That's Claude Duet, a new agent from Anthropic. It watches your connected apps, like Gmail and your calendar, and flags what needs attention. Every morning, it sends you a brief. Then it works on tasks in the background, on its own cloud computer. The best part? It asks before it sends, pays, signs or deletes anything. It's a research preview, with a US waitlist, for Claude Pro and Max subscribers. It checks your accounts every few hours, not nonstop, and it can't make phone calls yet. Would you let an agent handle your inbox? Follow for more AI tools.",
+  "scenes": [
+    {"scene": 1, "duration_seconds": 5, "narration": "What if your AI kept working after you closed the app?", "visual": "Person closing laptop and walking away while a screen keeps glowing", "broll_query": "closing laptop", "screen_text": "AI that keeps working"},
+    {"scene": 2, "duration_seconds": 5, "narration": "That's Claude Duet, a new agent from Anthropic.", "visual": "Futuristic digital agent concept", "broll_query": "robot", "screen_text": "Claude Duet"},
+    {"scene": 3, "duration_seconds": 9, "narration": "It watches your connected apps, like Gmail and your calendar, and flags what needs attention.", "visual": "Person checking email and calendar on a phone", "broll_query": "smartphone email", "screen_text": "Watches your apps"},
+    {"scene": 4, "duration_seconds": 6, "narration": "Every morning, it sends you a brief. Then it works on tasks in the background, on its own cloud computer.", "visual": "Data flowing in a server room", "broll_query": "server room", "screen_text": "Morning brief"},
+    {"scene": 5, "duration_seconds": 8, "narration": "The best part? It asks before it sends, pays, signs or deletes anything.", "visual": "Hand signing a document", "broll_query": "signing document", "screen_text": "You approve every move"},
+    {"scene": 6, "duration_seconds": 10, "narration": "It's a research preview, with a US waitlist, for Claude Pro and Max subscribers. It checks your accounts every few hours, not nonstop, and it can't make phone calls yet.", "visual": "Clock ticking", "broll_query": "clock time", "screen_text": "US waitlist, Pro and Max"},
+    {"scene": 7, "duration_seconds": 7, "narration": "Would you let an agent handle your inbox? Follow for more AI tools.", "visual": "Professional at desk thinking, then smiling", "broll_query": "office worker thinking", "screen_text": "Follow for more AI"}
+  ],
+  "cta": "Would you let an agent handle your inbox? Follow for more AI tools.",
+  "description": "Anthropic opened a research preview of Claude Duet, a proactive agent that watches your connected apps and works on tasks in the background. It's available by US waitlist to Claude Pro and Max subscribers, and it asks before sending, paying, signing or deleting. Follow for more AI tools and automation.",
+  "tags": ["Claude Duet", "Anthropic", "AI agent", "AI tools", "automation", "productivity", "Claude", "Shorts"],
+  "thumbnail_text": "AI Works While Away",
+  "estimated_duration_seconds": 50,
+  "sources": ["https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d", "https://betanews.com/article/proactive-ai-agent-claude-duet/", "https://www.vktr.com/ai-platforms/claude-duet-anthropic-previews-an-ai-agent-that-messages-you-first/"]
+}
