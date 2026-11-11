@@ -32,11 +32,11 @@ jobs:
       - name: Install tools
         timeout-minutes: 10
         run: |
-          sudo rm -f /var/lib/man-db/auto-update
-          sudo apt-get update -o Acquire::Retries=3
-          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          which ffmpeg ffprobe
           ffmpeg -version | head -1
-          pip install "edge-tts>=7" pillow requests
+          pip install edge-tts pillow requests
 
       - name: Work out video ID and version
         run: |
