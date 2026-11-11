@@ -12,7 +12,8 @@
       "bg": [
         "#0f172a",
         "#1d4ed8"
-      ]
+      ],
+      "broll_query": "Bold OpenAI-style logo animation splitting into"
     },
     {
       "scene": 2,
@@ -21,7 +22,8 @@
       "bg": [
         "#1e1b4b",
         "#7c3aed"
-      ]
+      ],
+      "broll_query": "Dark screen with code lines and"
     },
     {
       "scene": 3,
@@ -30,7 +32,8 @@
       "bg": [
         "#052e16",
         "#16a34a"
-      ]
+      ],
+      "broll_query": "Person at a security dashboard, then"
     },
     {
       "scene": 4,
@@ -39,7 +42,8 @@
       "bg": [
         "#431407",
         "#ea580c"
-      ]
+      ],
+      "broll_query": "Colorful image generation montage with ChatGPT,"
     },
     {
       "scene": 5,
@@ -48,7 +52,8 @@
       "bg": [
         "#0c4a6e",
         "#0891b2"
-      ]
+      ],
+      "broll_query": "Split screen: Flare with lightning bolt,"
     },
     {
       "scene": 6,
@@ -57,7 +62,8 @@
       "bg": [
         "#0f172a",
         "#1d4ed8"
-      ]
+      ],
+      "broll_query": "Screen recording style: typing a prompt,"
     },
     {
       "scene": 7,
@@ -66,7 +72,10 @@
       "bg": [
         "#1e1b4b",
         "#7c3aed"
-      ]
+      ],
+      "broll_query": "Two cards side by side with"
     }
-  ]
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
 }
