@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261109_0607",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "OpenAI just dropped two new things, and only one is for you.",
+      "screen_text": "2 new OpenAI releases",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "Bold OpenAI-style logo animation splitting into"
+    },
+    {
+      "scene": 2,
+      "narration": "First, GPT-6 Cyber. It's a model built for security research. Its job is helping find and fix software vulnerabilities.",
+      "screen_text": "GPT-6 Cyber",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "Dark screen with code lines and"
+    },
+    {
+      "scene": 3,
+      "narration": "It's aimed at security pros, not everyday chat.",
+      "screen_text": "Made for security pros",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "Person at a security dashboard, then"
+    },
+    {
+      "scene": 4,
+      "narration": "Second, Images 2.6. This one is for everyone. It's rolling out in ChatGPT, Codex, and the API.",
+      "screen_text": "Images 2.6 for everyone",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "Colorful image generation montage with ChatGPT,"
+    },
+    {
+      "scene": 5,
+      "narration": "In the API, you get two models. Flare is tuned for speed. Sunburst is tuned for quality.",
+      "screen_text": "Flare = speed. Sunburst = quality",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "Split screen: Flare with lightning bolt,"
+    },
+    {
+      "scene": 6,
+      "narration": "So here's a simple way to try it. Open ChatGPT and describe a poster for your next meeting. Then ask for a change, like a new color or headline.",
+      "screen_text": "Try: poster for your meeting",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "Screen recording style: typing a prompt,"
+    },
+    {
+      "scene": 7,
+      "narration": "That's it. Which one will you test first? Follow for more AI tool updates.",
+      "screen_text": "Follow for AI updates",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "Two cards side by side with"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}
