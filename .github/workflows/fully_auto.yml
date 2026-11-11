@@ -1,0 +1,136 @@
+name: Fully Auto (daily Short)
+
+# Research -> pick #1 -> script -> video -> YouTube, with no manual approvals.
+# Uses the same agents and prompts as the manual workflows, which keep working.
+
+on:
+  schedule:
+    - cron: "30 13 * * *"   # 13:30 UTC = 7:00 PM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: fully-auto
+
+jobs:
+  auto:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+      SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        timeout-minutes: 5
+        run: |
+          curl -sSL --retry 3 -o /tmp/ffmpeg.tar.xz https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+          mkdir -p /tmp/ffmpeg
+          tar -xf /tmp/ffmpeg.tar.xz -C /tmp/ffmpeg --strip-components=1
+          echo "/tmp/ffmpeg/bin" >> $GITHUB_PATH
+          pip install "edge-tts>=7" pillow requests google-api-python-client google-auth
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          echo "TODAY=$(date +%F)" >> $GITHUB_ENV
+
+      # 1. Topics
+      - name: Claude researches topics
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Read the file prompts/researcher.md. Today's date is ${{ env.TODAY }}.
+            The focus is: All AI trends.
+            Follow those instructions and use web search to find real, current topics.
+            Do not print the JSON in your reply. Instead, save the final JSON
+            (the {"topics": [...]} object only) to a file named topics.json in the
+            current directory.
+          claude_args: |
+            --allowedTools "WebSearch,Read,Write"
+            --max-turns 15
+
+      - name: Pick topic 1
+        run: |
+          test -f topics.json || { echo "Research did not save topics.json"; exit 1; }
+          mkdir -p state
+          cp topics.json state/topics.json
+          python agents/post_topics.py
+          TOPIC_NUMBER=1 python agents/pick_topic.py
+          VIDEO_ID=$(python -c "import json; print(json.load(open('state/selected.json'))['video_id'])")
+          mkdir -p state/$VIDEO_ID
+          echo "VIDEO_ID=$VIDEO_ID" >> $GITHUB_ENV
+          echo "PREV=0" >> $GITHUB_ENV
+          echo "VERSION=1" >> $GITHUB_ENV
+
+      # 2. Script
+      - name: Claude writes the script
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            You are the Script Writer agent.
+            Read prompts/script.md for your instructions and state/selected.json for the approved topic.
+            Write a fresh script and save it as state/${{ env.VIDEO_ID }}/script_v1.json
+            Do not print the script in your reply. Only save the file.
+          claude_args: |
+            --allowedTools "WebSearch,Read,Write"
+            --max-turns 15
+
+      - name: Approve script
+        run: |
+          python agents/post_script.py
+          python agents/approve_script.py
+
+      # 3. Video
+      - name: Render video
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          python agents/build_plan.py
+          python agents/render_video.py
+          python agents/post_video.py
+          python agents/approve_video.py
+
+      # 4. Upload
+      - name: Upload to YouTube
+        env:
+          PRIVACY: public
+          TITLE_NUMBER: "1"
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python agents/publish_youtube.py
+          rm -f state/$VIDEO_ID/video_v*.mp4 state/$VIDEO_ID/thumbnail_v*.png
+
+      # Always save progress, so a failed day can be finished with the manual workflows.
+      - name: Save state to repo
+        if: always()
+        run: |
+          git add state
+          git commit -m "Fully auto ${{ env.TODAY }} ${{ env.VIDEO_ID }}" || echo "No changes"
+          git pull --rebase --autostash origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
+
+      - name: Tell Slack if something failed
+        if: failure()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python - <<'EOF'
+          import os, requests
+          requests.post(
+              "https://slack.com/api/chat.postMessage",
+              headers={"Authorization": f"Bearer {os.environ['SLACK_BOT_TOKEN']}"},
+              json={"channel": os.environ["SLACK_CHANNEL_ID"],
+                    "text": f"*Fully Auto failed today.* Log: {os.environ['RUN_URL']}\n"
+                            "You can finish this video with the manual workflows."},
+              timeout=30,
+          )
+          EOF
