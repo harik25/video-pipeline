@@ -1,17 +1,12 @@
 {
-  "video_id": "YT_20261111_1514",
+  "video_id": "YT_20261111_1522",
   "topic": {
     "rank": 1,
-    "title": "Kimi K3.1 Pro goes open weights",
-    "angle": "A top-tier open-weights model from Moonshot is out, so explain what open weights means and why beginners can now run frontier-level AI for free.",
+    "title": "Claude Duet: the AI agent that works while you're away",
+    "angle": "Anthropic's proactive agent app (research preview, Pro/Max) keeps working on your tasks in the background using connected apps and a cloud browser.",
     "potential": "High",
-    "freshness": "High",
-    "source": "https://thursdai.news/releases/2026-11"
+    "freshness": "Medium",
+    "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
   },
-  "status": "UPLOADED",
-  "approved_script_version": 1,
-  "approved_video_version": 1,
-  "youtube_video_id": "eG_xdYjtThE",
-  "youtube_url": "https://youtu.be/eG_xdYjtThE",
-  "youtube_privacy": "public"
+  "status": "TOPIC_APPROVED"
 }
