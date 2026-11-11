@@ -1,2 +1,6 @@
 anthropic
 requests
+edge-tts>=7
+pillow
+google-api-python-client
+google-auth
