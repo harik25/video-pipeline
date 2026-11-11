@@ -12,6 +12,12 @@ Rules:
 - End with a short call to action.
 - 5-7 scenes. Scene durations must add up to estimated_duration_seconds.
 - Visuals are vertical 9:16. Keep screen_text short (max 6 words).
+- Each scene needs a broll_query: a 2-3 word search for free stock footage (Pixabay)
+  that matches what is being said. Use concrete, filmable things: people, places, objects,
+  actions. Never use brand, product or company names, logos or app screenshots, because
+  stock sites do not have them. Good: "hacker typing", "woman laptop cafe",
+  "robot arm factory". Bad: "OpenAI logo", "ChatGPT interface", "productivity".
+  Use a different query in every scene.
 
 Save valid JSON only, in exactly this shape:
 {
@@ -24,6 +30,7 @@ Save valid JSON only, in exactly this shape:
       "duration_seconds": 5,
       "narration": "the part of the narration spoken in this scene",
       "visual": "what is shown on screen",
+      "broll_query": "2-3 word stock footage search",
       "screen_text": "short overlay text"
     }
   ],
