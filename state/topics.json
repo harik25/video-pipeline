@@ -1,0 +1,44 @@
+{
+  "topics": [
+    {
+      "rank": 1,
+      "title": "Kimi K3.1 Pro goes open weights",
+      "angle": "A top-tier open-weights model from Moonshot is out, so explain what open weights means and why beginners can now run frontier-level AI for free.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://thursdai.news/releases/2026-11"
+    },
+    {
+      "rank": 2,
+      "title": "Grok 4.6 debuts from xAI",
+      "angle": "Quick breakdown of what is new in Grok 4.6 and how it stacks up against rival chatbots.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://for.you.com/posts/grok-4-6-debuts-as-nvidia-google-push-new-ai-models-c41d4da1"
+    },
+    {
+      "rank": 3,
+      "title": "Cognition SWE-2 Flash coding agent model",
+      "angle": "Show how a fast, cheap coding model changes AI-assisted software development for non-programmers and pros alike.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://thursdai.news/releases/2026-11"
+    },
+    {
+      "rank": 4,
+      "title": "Supervise AI agents from your iPhone (DigitalOcean Cuttlefish)",
+      "angle": "Agents now work in the background while you approve their actions from your phone, so show what that workflow looks like.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
+    },
+    {
+      "rank": 5,
+      "title": "Tencent Hy4: vision and computer use with 1M context",
+      "angle": "Explain how a model that sees your screen and handles a million tokens of context can automate everyday computer tasks.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://thursdai.news/releases/2026-11"
+    }
+  ]
+}

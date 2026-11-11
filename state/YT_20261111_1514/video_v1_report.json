@@ -1,0 +1,66 @@
+{
+  "duration": 56.1,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 30.7,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "person shocked laptop",
+      "id": 10822,
+      "url": "https://pixabay.com/videos/id-10822/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "computer code",
+      "id": 847,
+      "url": "https://pixabay.com/videos/id-847/",
+      "author": "geralt"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "calendar page",
+      "id": 241000,
+      "url": "https://pixabay.com/videos/id-241000/",
+      "author": "Nasrullah_Khan"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "data network",
+      "id": 14900,
+      "url": "https://pixabay.com/videos/id-14900/",
+      "author": "cipnt"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "frustrated typing",
+      "id": 180776,
+      "url": "https://pixabay.com/videos/id-180776/",
+      "author": "Darioguzben"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "server room",
+      "id": 345428,
+      "url": "https://pixabay.com/videos/id-345428/",
+      "author": "WhiteHatDesigner"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "cyber security",
+      "id": 223248,
+      "url": "https://pixabay.com/videos/id-223248/",
+      "author": "NickyPe"
+    }
+  ],
+  "warnings": []
+}

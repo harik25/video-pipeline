@@ -1,0 +1,24 @@
+{
+  "titles": ["Kimi K3.1 Pro Is Now Open Weights", "Open Weights Explained in 50 Seconds", "A Top AI Model Just Went Open"],
+  "hook": "A top-tier AI model just went open weights. Here's what that means.",
+  "narration": "A top-tier AI model just went open weights. Here's what that means. Open weights means the trained model's files are public. You can download them, host them yourself, and build on top of them. Moonshot AI released Kimi K3.1 Pro's weights on Hugging Face on November fourth. It's a huge mixture-of-experts model: 2.8 trillion parameters in total, with 104 billion active at once, and a million-token context window. Here's the catch. The files are over a terabyte, so this won't run on your laptop. But companies and researchers with big hardware can host it themselves, instead of relying on one closed provider. Moonshot also removed cyber-attack training data from this version. Want more AI news? Follow for more.",
+  "scenes": [
+    {"scene": 1, "duration_seconds": 6, "narration": "A top-tier AI model just went open weights. Here's what that means.", "visual": "Bold title card over dark background", "broll_query": "person shocked laptop", "screen_text": "Open weights?"},
+    {"scene": 2, "duration_seconds": 8, "narration": "Open weights means the trained model's files are public. You can download them, host them yourself, and build on top of them.", "visual": "Code scrolling on a screen", "broll_query": "computer code", "screen_text": "Files are public"},
+    {"scene": 3, "duration_seconds": 6, "narration": "Moonshot AI released Kimi K3.1 Pro's weights on Hugging Face on November fourth.", "visual": "Calendar page turning", "broll_query": "calendar page", "screen_text": "Released Nov 4"},
+    {"scene": 4, "duration_seconds": 8, "narration": "It's a huge mixture-of-experts model: 2.8 trillion parameters in total, with 104 billion active at once, and a million-token context window.", "visual": "Glowing network nodes", "broll_query": "data network", "screen_text": "2.8T parameters"},
+    {"scene": 5, "duration_seconds": 7, "narration": "Here's the catch. The files are over a terabyte, so this won't run on your laptop.", "visual": "Person frustrated at laptop", "broll_query": "frustrated typing", "screen_text": "Not for laptops"},
+    {"scene": 6, "duration_seconds": 8, "narration": "But companies and researchers with big hardware can host it themselves, instead of relying on one closed provider.", "visual": "Rows of servers", "broll_query": "server room", "screen_text": "Self-host it"},
+    {"scene": 7, "duration_seconds": 7, "narration": "Moonshot also removed cyber-attack training data from this version. Want more AI news? Follow for more.", "visual": "Padlock and code", "broll_query": "cyber security", "screen_text": "Cyber data removed"}
+  ],
+  "cta": "Want more AI news? Follow for more.",
+  "description": "Moonshot AI released the weights for Kimi K3.1 Pro on Hugging Face. Here's what open weights means and why you probably can't run this one on a laptop.",
+  "tags": ["Kimi K3.1 Pro", "Moonshot AI", "open weights", "open source AI", "AI news", "Hugging Face"],
+  "thumbnail_text": "Open Weights Explained",
+  "estimated_duration_seconds": 50,
+  "sources": [
+    "https://technode.com/2026/11/05/moonshot-ai-releases-kimi-k3-1-pro-model-weights/",
+    "https://runtimewire.com/article/moonshot-ai-kimi-k3-1-pro-weights",
+    "https://thursdai.news/releases/2026-11"
+  ]
+}

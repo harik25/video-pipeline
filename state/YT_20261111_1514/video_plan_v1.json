@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261111_1514",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "A top-tier AI model just went open weights. Here's what that means.",
+      "screen_text": "Open weights?",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "person shocked laptop"
+    },
+    {
+      "scene": 2,
+      "narration": "Open weights means the trained model's files are public. You can download them, host them yourself, and build on top of them.",
+      "screen_text": "Files are public",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 3,
+      "narration": "Moonshot AI released Kimi K3.1 Pro's weights on Hugging Face on November fourth.",
+      "screen_text": "Released Nov 4",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "calendar page"
+    },
+    {
+      "scene": 4,
+      "narration": "It's a huge mixture-of-experts model: 2.8 trillion parameters in total, with 104 billion active at once, and a million-token context window.",
+      "screen_text": "2.8T parameters",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "data network"
+    },
+    {
+      "scene": 5,
+      "narration": "Here's the catch. The files are over a terabyte, so this won't run on your laptop.",
+      "screen_text": "Not for laptops",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "frustrated typing"
+    },
+    {
+      "scene": 6,
+      "narration": "But companies and researchers with big hardware can host it themselves, instead of relying on one closed provider.",
+      "screen_text": "Self-host it",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "server room"
+    },
+    {
+      "scene": 7,
+      "narration": "Moonshot also removed cyber-attack training data from this version. Want more AI news? Follow for more.",
+      "screen_text": "Cyber data removed",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "cyber security"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}
