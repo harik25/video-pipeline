@@ -46,8 +46,11 @@ def upload(path, title, comment):
 
 
 def main():
-    vid = os.environ["VIDEO_ID"]
-    ver = os.environ["VERSION"]
+    vid = os.environ.get("VIDEO_ID")
+    ver = os.environ.get("VERSION")
+    if not (vid and ver):
+        post_text("Video creator failed before rendering. Check the GitHub Actions log.")
+        return
     d = f"state/{vid}"
     video = f"{d}/video_v{ver}.mp4"
     report_path = f"{d}/video_v{ver}_report.json"
