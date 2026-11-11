@@ -11,8 +11,11 @@ HEADERS = {"User-Agent": "video-pipeline/1.0 (YouTube Shorts renderer)"}
 # state/ so the workflow commits it and re-renders reuse the same results.
 CACHE_PATH = "state/broll_cache.json"
 CACHE_SECONDS = 24 * 3600
+CACHE_VERSION = 2
 TARGET_HEIGHT = 1920
 MAX_BYTES = 150_000_000
+# Tried after the scene's own search, for an AI and tech channel.
+DEFAULT_FALLBACKS = ["artificial intelligence", "computer", "technology"]
 
 
 def _load_cache():
@@ -22,7 +25,8 @@ def _load_cache():
     except (OSError, ValueError):
         return {}
     now = time.time()
-    return {q: e for q, e in cache.items() if now - e.get("t", 0) < CACHE_SECONDS}
+    return {q: e for q, e in cache.items()
+            if e.get("v") == CACHE_VERSION and now - e.get("t", 0) < CACHE_SECONDS}
 
 
 def _save_cache(cache):
@@ -37,7 +41,8 @@ def _search(query, api_key, cache):
         return cache[ckey]["hits"]
     r = requests.get(
         SEARCH_URL,
-        params={"key": api_key, "q": query[:100], "video_type": "film",
+        # "all" includes motion graphics, which suit AI and tech topics well.
+        params={"key": api_key, "q": query[:100], "video_type": "all",
                 "safesearch": "true", "per_page": 20},
         headers=HEADERS,
         timeout=30,
@@ -46,10 +51,10 @@ def _search(query, api_key, cache):
         raise RuntimeError(f"Pixabay returned HTTP {r.status_code}: {r.text[:200]}")
     hits = [
         {"id": h["id"], "pageURL": h.get("pageURL"), "duration": h.get("duration", 0),
-         "user": h.get("user"), "videos": h.get("videos", {})}
+         "user": h.get("user"), "tags": h.get("tags", ""), "videos": h.get("videos", {})}
         for h in r.json().get("hits", [])
     ]
-    cache[ckey] = {"t": time.time(), "hits": hits}
+    cache[ckey] = {"v": CACHE_VERSION, "t": time.time(), "hits": hits}
     _save_cache(cache)
     return hits
 
@@ -75,6 +80,12 @@ def _best_rendition(hit):
     if sharp:
         return min(sharp, key=lambda v: v["width"] * v["height"])
     return max(rends, key=lambda v: v["width"] * v["height"])
+
+
+def _relevance(hit, query):
+    """How many words of the search appear in the clip's tags."""
+    tags = (hit.get("tags") or "").lower()
+    return sum(1 for w in query.lower().split() if w in tags)
 
 
 def _variants(query):
@@ -104,7 +115,12 @@ def fetch_clip(queries, min_seconds, used_ids, dest):
     if not key:
         return None
     cache = _load_cache()
-    for q in queries:
+    # The scene's own search first, then the AI-themed fallbacks, then the rest.
+    all_queries = []
+    for q in list(queries[:1]) + DEFAULT_FALLBACKS + list(queries[1:]):
+        if q and q not in all_queries:
+            all_queries.append(q)
+    for q in all_queries:
         if not q or not q.strip():
             continue
         for variant in _variants(q):
@@ -115,8 +131,8 @@ def fetch_clip(queries, min_seconds, used_ids, dest):
                 print(f"Pixabay search failed for {variant!r}: {msg}")
                 continue
             fresh = [h for h in hits if h.get("id") not in used_ids]
-            # Vertical clips first (less cropping), then clips long enough for the scene.
-            fresh.sort(key=lambda h: (not _is_vertical(h),
+            # Best tag match first, then vertical (less cropping), then long enough.
+            fresh.sort(key=lambda h: (-_relevance(h, variant), not _is_vertical(h),
                                       (h.get("duration") or 0) < min_seconds))
             for h in fresh:
                 rend = _best_rendition(h)
