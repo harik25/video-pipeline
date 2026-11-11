@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261111_1522",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "What if your AI kept working after you closed the app?",
+      "screen_text": "AI that keeps working",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "closing laptop"
+    },
+    {
+      "scene": 2,
+      "narration": "That's Claude Duet, a new agent from Anthropic.",
+      "screen_text": "Claude Duet",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "robot"
+    },
+    {
+      "scene": 3,
+      "narration": "It watches your connected apps, like Gmail and your calendar, and flags what needs attention.",
+      "screen_text": "Watches your apps",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "smartphone email"
+    },
+    {
+      "scene": 4,
+      "narration": "Every morning, it sends you a brief. Then it works on tasks in the background, on its own cloud computer.",
+      "screen_text": "Morning brief",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "server room"
+    },
+    {
+      "scene": 5,
+      "narration": "The best part? It asks before it sends, pays, signs or deletes anything.",
+      "screen_text": "You approve every move",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "signing document"
+    },
+    {
+      "scene": 6,
+      "narration": "It's a research preview, with a US waitlist, for Claude Pro and Max subscribers. It checks your accounts every few hours, not nonstop, and it can't make phone calls yet.",
+      "screen_text": "US waitlist, Pro and Max",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "clock time"
+    },
+    {
+      "scene": 7,
+      "narration": "Would you let an agent handle your inbox? Follow for more AI tools.",
+      "screen_text": "Follow for more AI",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "office worker thinking"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

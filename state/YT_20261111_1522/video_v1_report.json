@@ -1,0 +1,66 @@
+{
+  "duration": 48.3,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 20.4,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "closing laptop",
+      "id": 368623,
+      "url": "https://pixabay.com/videos/id-368623/",
+      "author": "gulshari_jamil"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "robot",
+      "id": 174167,
+      "url": "https://pixabay.com/videos/id-174167/",
+      "author": "Eartvideos"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "smartphone email",
+      "id": 90,
+      "url": "https://pixabay.com/videos/id-90/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "server room",
+      "id": 345428,
+      "url": "https://pixabay.com/videos/id-345428/",
+      "author": "WhiteHatDesigner"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "signing document",
+      "id": 96673,
+      "url": "https://pixabay.com/videos/id-96673/",
+      "author": "tommyvideo"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "clock time",
+      "id": 6358,
+      "url": "https://pixabay.com/videos/id-6358/",
+      "author": "PIRO4D"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "office worker thinking",
+      "id": 365916,
+      "url": "https://pixabay.com/videos/id-365916/",
+      "author": "doktorkleinmusic"
+    }
+  ],
+  "warnings": []
+}
