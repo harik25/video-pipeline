@@ -2,42 +2,42 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Kimi K3.1 Pro goes open weights",
-      "angle": "A top-tier open-weights model from Moonshot is out, so explain what open weights means and why beginners can now run frontier-level AI for free.",
+      "title": "Claude Duet: the AI agent that works while you're away",
+      "angle": "Anthropic's proactive agent app (research preview, Pro/Max) keeps working on your tasks in the background using connected apps and a cloud browser.",
       "potential": "High",
-      "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "freshness": "Medium",
+      "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
     },
     {
       "rank": 2,
-      "title": "Grok 4.6 debuts from xAI",
-      "angle": "Quick breakdown of what is new in Grok 4.6 and how it stacks up against rival chatbots.",
+      "title": "GPT-5.6 Sol, Terra and Luna explained",
+      "angle": "OpenAI's three-tier GPT-5.6 family brings a ~1M-token context and native agents; explain which tier a beginner should pick.",
       "potential": "High",
-      "freshness": "High",
-      "source": "https://for.you.com/posts/grok-4-6-debuts-as-nvidia-google-push-new-ai-models-c41d4da1"
+      "freshness": "Medium",
+      "source": "https://gcn.com/?p=20242"
     },
     {
       "rank": 3,
-      "title": "Cognition SWE-2 Flash coding agent model",
-      "angle": "Show how a fast, cheap coding model changes AI-assisted software development for non-programmers and pros alike.",
+      "title": "Meta Muse vs Claude Duet: the proactive agent race",
+      "angle": "Meta's Muse and Anthropic's Duet launched within a day of each other, so compare how each assistant acts on its own.",
       "potential": "Medium",
-      "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "freshness": "Medium",
+      "source": "https://tech-insider.org/claude-duet-anthropic-opus-5-5-agent-vs-muse-2026/"
     },
     {
       "rank": 4,
-      "title": "Supervise AI agents from your iPhone (DigitalOcean Cuttlefish)",
-      "angle": "Agents now work in the background while you approve their actions from your phone, so show what that workflow looks like.",
+      "title": "Manage AI agents from your iPhone: DigitalOcean Cuttlefish",
+      "angle": "DigitalOcean's new iPhone app lets you supervise Managed Agents on the go, a sign agent oversight is going mobile.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
       "rank": 5,
-      "title": "Tencent Hy4: vision and computer use with 1M context",
-      "angle": "Explain how a model that sees your screen and handles a million tokens of context can automate everyday computer tasks.",
+      "title": "November 2026 AI release roundup",
+      "angle": "Quick tour of this month's releases (GPT-Image 2.6, GPT-6 Cyber, Kimi K3.1 Pro open weights, Muse Spark 1.1), flagged as needing verification against official sources.",
       "potential": "Medium",
-      "freshness": "Medium",
+      "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     }
   ]
