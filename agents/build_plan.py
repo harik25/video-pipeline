@@ -1,6 +1,5 @@
 import json
 import os
-import shutil
 
 PALETTES = [
     ("#0f172a", "#1d4ed8"),
@@ -11,6 +10,13 @@ PALETTES = [
 ]
 
 
+def default_query(scene):
+    """Stock-footage search for a scene. Older scripts have no broll_query,
+    so fall back to the first words of the visual description."""
+    q = (scene.get("broll_query") or "").strip()
+    return q or " ".join(scene.get("visual", "").split()[:6])
+
+
 def main():
     state = json.load(open("state/selected.json"))
     vid = state["video_id"]
@@ -19,16 +25,16 @@ def main():
     ver = int(os.environ["VERSION"])
     d = f"state/{vid}"
     out = f"{d}/video_plan_v{ver}.json"
+    script = json.load(open(f"{d}/script_v{script_version}.json"))
+    script_scenes = {s["scene"]: s for s in script["scenes"]}
 
     plan = None
     if prev > 0:
         old = json.load(open(f"{d}/video_plan_v{prev}.json"))
         if old.get("script_version") == script_version:
-            shutil.copy(f"{d}/video_plan_v{prev}.json", out)
             plan = old
 
     if plan is None:
-        script = json.load(open(f"{d}/script_v{script_version}.json"))
         plan = {
             "video_id": vid,
             "script_version": script_version,
@@ -45,6 +51,13 @@ def main():
                 for i, s in enumerate(script["scenes"])
             ],
         }
+
+    # New settings, also filled in for plans made before the b-roll upgrade.
+    plan.setdefault("music_volume", 0.12)
+    plan.setdefault("show_headline", True)
+    for sc in plan["scenes"]:
+        if not sc.get("broll_query"):
+            sc["broll_query"] = default_query(script_scenes.get(sc["scene"], {}))
 
     voice = os.environ.get("VOICE", "").strip()
     if voice and not voice.startswith("keep"):
