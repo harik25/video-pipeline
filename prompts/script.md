@@ -18,6 +18,10 @@ Rules:
   stock sites do not have them. Good: "hacker typing", "woman laptop cafe",
   "robot arm factory". Bad: "OpenAI logo", "ChatGPT interface", "productivity".
   Use a different query in every scene.
+  For AI and tech news, footage that stock sites have plenty of: "computer code",
+  "typing laptop", "server room", "circuit board", "cyber security", "robot",
+  "smartphone", "data network", "office meeting", "digital art". Match the meaning of
+  the scene (security -> "cyber security", images -> "digital art", speed -> "light speed").
 
 Save valid JSON only, in exactly this shape:
 {
