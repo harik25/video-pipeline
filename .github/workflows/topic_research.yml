@@ -1,8 +1,6 @@
 name: Topic Research
 
 on:
-  schedule:
-    - cron: "30 11 * * *"   # 11:30 UTC = 5:00 PM IST
   workflow_dispatch:
     inputs:
       focus:
