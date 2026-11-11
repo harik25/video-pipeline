@@ -34,7 +34,7 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-dejavu-core
           which ffmpeg ffprobe
           ffmpeg -version | head -1
-          pip install edge-tts pillow requests
+          pip install "edge-tts>=7" pillow requests
 
       - name: Work out video ID and version
         run: |
@@ -62,8 +62,11 @@ jobs:
             state/${{ env.VIDEO_ID }}/video_plan_v${{ env.VERSION }}.json
             to apply this feedback: ${{ inputs.feedback }}
             Allowed changes: "voice", "rate" (e.g. "-10%" slower, "+10%" faster),
-            "font_scale" (1.0 is normal, 1.3 is bigger), and per scene "screen_text"
-            and "bg" (a list of two hex colors). Never change "narration" or the
+            "font_scale" (1.0 is normal, 1.3 is bigger), "music_volume" (0 to 0.3,
+            0 means no music), "show_headline" (true or false), and per scene
+            "screen_text", "broll_query" (a 2-3 word stock footage search with no
+            brand names; change it when the user wants different footage) and "bg"
+            (two hex colors, used only if no footage is found). Never change "narration" or the
             number of scenes. If the feedback needs a narration change, leave the
             file unchanged. Keep the JSON valid. Do not print anything long.
           claude_args: |
@@ -71,6 +74,8 @@ jobs:
             --max-turns 8
 
       - name: Render video
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python agents/render_video.py
 
       - name: Save video to repo
