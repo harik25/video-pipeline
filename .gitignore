@@ -1,0 +1,5 @@
+# local render scratch folders (stock clips, audio, temp videos)
+work_*/
+.env
+__pycache__/
+*.pyc
