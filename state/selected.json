@@ -8,7 +8,10 @@
     "freshness": "Medium",
     "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
   },
-  "status": "VIDEO_APPROVED",
+  "status": "UPLOADED",
   "approved_script_version": 1,
-  "approved_video_version": 1
+  "approved_video_version": 1,
+  "youtube_video_id": "2mYUejC8D5I",
+  "youtube_url": "https://youtu.be/2mYUejC8D5I",
+  "youtube_privacy": "public"
 }
