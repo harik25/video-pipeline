@@ -1,0 +1,66 @@
+{
+  "duration": 53.2,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 17.1,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "video conference",
+      "id": 35053,
+      "url": "https://pixabay.com/videos/id-35053/",
+      "author": "arruvybz"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "office meeting",
+      "id": 2340,
+      "url": "https://pixabay.com/videos/id-2340/",
+      "author": "Life-Of-Vids"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "typing laptop",
+      "id": 10822,
+      "url": "https://pixabay.com/videos/id-10822/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "whiteboard planning",
+      "id": 3161,
+      "url": "https://pixabay.com/videos/id-3161/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "spreadsheet data",
+      "id": 293084,
+      "url": "https://pixabay.com/videos/id-293084/",
+      "author": "RainMeditateHub"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "business woman",
+      "id": 86867,
+      "url": "https://pixabay.com/videos/id-86867/",
+      "author": "atiqurrahman0047"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "man thinking",
+      "id": 122389,
+      "url": "https://pixabay.com/videos/id-122389/",
+      "author": "u_n92ynpt32e"
+    }
+  ],
+  "warnings": []
+}

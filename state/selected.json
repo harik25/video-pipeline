@@ -1,12 +1,12 @@
 {
-  "video_id": "YT_20261112_1448",
+  "video_id": "YT_20261112_1501",
   "topic": {
     "rank": 1,
-    "title": "GPT-5.6: OpenAI's agentic and coding push",
-    "angle": "Quick breakdown of what GPT-5.6 reportedly adds (huge context window, agent and coding focus) and what it means for everyday users.",
+    "title": "Claude's new office suite: Whiteboards, Sheets, Meetings",
+    "angle": "Quick tour of Anthropic's new Claude Whiteboards, Sheets, Data and Meetings tools and what they replace in your workday.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
+    "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/"
   },
   "status": "VIDEO_APPROVED",
   "approved_script_version": 1,

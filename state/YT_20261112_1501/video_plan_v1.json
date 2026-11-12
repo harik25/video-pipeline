@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261112_1501",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Claude can now join your video call and start working while you're still talking.",
+      "screen_text": "Claude joins your calls",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "video conference"
+    },
+    {
+      "scene": 2,
+      "narration": "Anthropic announced Claude Meetings on November tenth. It joins Google Meet as a visible participant, just like a coworker.",
+      "screen_text": "Claude Meetings",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 3,
+      "narration": "It takes notes and pulls out action items. You'll find them in Claude dot A I after the call.",
+      "screen_text": "Notes and action items",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "typing laptop"
+    },
+    {
+      "scene": 4,
+      "narration": "Then there's Claude Whiteboards. Talk through a plan, and Claude turns it into a board with timelines and deadlines.",
+      "screen_text": "Plan to timeline",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "whiteboard planning"
+    },
+    {
+      "scene": 5,
+      "narration": "There's also Claude Sheets, so your spreadsheet work lives in the same place as everything else.",
+      "screen_text": "Claude Sheets",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "spreadsheet data"
+    },
+    {
+      "scene": 6,
+      "narration": "Meetings is in beta for Team and Enterprise plans. Whiteboards is in beta on paid plans.",
+      "screen_text": "Beta: paid plans",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "business woman"
+    },
+    {
+      "scene": 7,
+      "narration": "Imagine skipping the recap email entirely. Would you let an A I sit in on your meetings? Follow for more A I tools.",
+      "screen_text": "Would you try it?",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "man thinking"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

@@ -1,0 +1,77 @@
+{
+  "titles": [
+    "Claude Can Now Join Your Meetings",
+    "Claude's New Office Suite in 50 Seconds",
+    "Claude Whiteboards, Sheets & Meetings Explained"
+  ],
+  "hook": "Claude can now join your video call and start working while you're still talking.",
+  "narration": "Claude can now join your video call and start working while you're still talking. Anthropic announced Claude Meetings on November tenth. It joins Google Meet as a visible participant, just like a coworker. It takes notes and pulls out action items. You'll find them in Claude dot A I after the call. Then there's Claude Whiteboards. Talk through a plan, and Claude turns it into a board with timelines and deadlines. There's also Claude Sheets, so your spreadsheet work lives in the same place as everything else. Meetings is in beta for Team and Enterprise plans. Whiteboards is in beta on paid plans. Imagine skipping the recap email entirely. Would you let an A I sit in on your meetings? Follow for more A I tools.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "narration": "Claude can now join your video call and start working while you're still talking.",
+      "visual": "Person on a video call",
+      "broll_query": "video conference",
+      "screen_text": "Claude joins your calls"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 8,
+      "narration": "Anthropic announced Claude Meetings on November tenth. It joins Google Meet as a visible participant, just like a coworker.",
+      "visual": "Team in a meeting room",
+      "broll_query": "office meeting",
+      "screen_text": "Claude Meetings"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 8,
+      "narration": "It takes notes and pulls out action items. You'll find them in Claude dot A I after the call.",
+      "visual": "Typing notes on a laptop",
+      "broll_query": "typing laptop",
+      "screen_text": "Notes and action items"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 9,
+      "narration": "Then there's Claude Whiteboards. Talk through a plan, and Claude turns it into a board with timelines and deadlines.",
+      "visual": "Team planning at a whiteboard",
+      "broll_query": "whiteboard planning",
+      "screen_text": "Plan to timeline"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 7,
+      "narration": "There's also Claude Sheets, so your spreadsheet work lives in the same place as everything else.",
+      "visual": "Spreadsheet data on a screen",
+      "broll_query": "spreadsheet data",
+      "screen_text": "Claude Sheets"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 7,
+      "narration": "Meetings is in beta for Team and Enterprise plans. Whiteboards is in beta on paid plans.",
+      "visual": "Professional at a desk checking options",
+      "broll_query": "business woman",
+      "screen_text": "Beta: paid plans"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 8,
+      "narration": "Imagine skipping the recap email entirely. Would you let an A I sit in on your meetings? Follow for more A I tools.",
+      "visual": "Person thinking at a desk",
+      "broll_query": "man thinking",
+      "screen_text": "Would you try it?"
+    }
+  ],
+  "cta": "Follow for more A I tools.",
+  "description": "Anthropic announced Claude Meetings, Whiteboards and Sheets on November 10, 2026. Here's a quick look at what each one does and who can use it. Would you let Claude join your calls?",
+  "tags": ["Claude", "Anthropic", "AI tools", "Claude Meetings", "Claude Whiteboards", "Claude Sheets", "AI productivity", "Google Meet"],
+  "thumbnail_text": "Claude Joins Your Meetings",
+  "estimated_duration_seconds": 53,
+  "sources": [
+    "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
+    "https://betanews.com/article/claude-meetings-whiteboards-sheets-anthropic/",
+    "https://www.unite.ai/anthropic-announces-claude-meetings-with-a-google-meet-whiteboard-beta/"
+  ]
+}

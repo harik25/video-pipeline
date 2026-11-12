@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "GPT-5.6: OpenAI's agentic and coding push",
-      "angle": "Quick breakdown of what GPT-5.6 reportedly adds (huge context window, agent and coding focus) and what it means for everyday users.",
+      "title": "Claude's new office suite: Whiteboards, Sheets, Meetings",
+      "angle": "Quick tour of Anthropic's new Claude Whiteboards, Sheets, Data and Meetings tools and what they replace in your workday.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
+      "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/"
     },
     {
       "rank": 2,
-      "title": "Anthropic's new proactive AI agent",
-      "angle": "AI that acts before you ask: explain what a proactive agent is and how it could change your workday.",
+      "title": "Anthropic launches new Claude models",
+      "angle": "What the newly launched Claude models (reported as Mythos 5.2) change for everyday users, in 45 seconds.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
+      "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-12-2026/"
     },
     {
       "rank": 3,
-      "title": "Supervise AI agents from your phone (DigitalOcean Cuttlefish)",
-      "angle": "Show how an iPhone app lets you watch live agent sessions, approve or deny tool calls and stop runs remotely.",
+      "title": "Meta's Muse Ember and the AI coding race",
+      "angle": "Meta joins the AI model race with its Muse line, so explain what it means versus ChatGPT and Claude.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://llm-stats.com/ai-news"
+    },
+    {
+      "rank": 4,
+      "title": "Supervise AI agents from your iPhone",
+      "angle": "DigitalOcean's Cuttlefish app lets you approve or stop agent tool calls from your phone, and shows why agent oversight is becoming a real skill.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
-      "rank": 4,
-      "title": "Coding agent models: Cognition's SWE-2 Flash",
-      "angle": "A fast coding-agent model landed in the November release wave; show what beginners can build with agentic coding tools.",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
-    },
-    {
       "rank": 5,
-      "title": "AI productivity tools are becoming agents (Notion Custom Agents)",
-      "angle": "Productivity apps are shifting from assistants to systems that take action; show Notion Custom Agents as a practical example.",
+      "title": "ChatGPT Work and the GPT-5.6 family (Sol, Terra, Luna)",
+      "angle": "Explain the three GPT-5.6 tiers and which one beginners should pick, with ChatGPT Work as the automation hook.",
       "potential": "Medium",
       "freshness": "Medium",
-      "source": "https://www.taskade.com/blog/best-ai-tools-for-productivity"
+      "source": "https://axios.com/2026/07/09/ai-openai-gpt-release"
     }
   ]
 }
