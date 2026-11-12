@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Claude Duet: the AI agent that works while you're away",
-      "angle": "Anthropic's proactive agent app (research preview, Pro/Max) keeps working on your tasks in the background using connected apps and a cloud browser.",
+      "title": "GPT-5.6: OpenAI's agentic and coding push",
+      "angle": "Quick breakdown of what GPT-5.6 reportedly adds (huge context window, agent and coding focus) and what it means for everyday users.",
       "potential": "High",
-      "freshness": "Medium",
-      "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
+      "freshness": "High",
+      "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
     },
     {
       "rank": 2,
-      "title": "GPT-5.6 Sol, Terra and Luna explained",
-      "angle": "OpenAI's three-tier GPT-5.6 family brings a ~1M-token context and native agents; explain which tier a beginner should pick.",
+      "title": "Anthropic's new proactive AI agent",
+      "angle": "AI that acts before you ask: explain what a proactive agent is and how it could change your workday.",
       "potential": "High",
-      "freshness": "Medium",
-      "source": "https://gcn.com/?p=20242"
+      "freshness": "High",
+      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
       "rank": 3,
-      "title": "Meta Muse vs Claude Duet: the proactive agent race",
-      "angle": "Meta's Muse and Anthropic's Duet launched within a day of each other, so compare how each assistant acts on its own.",
-      "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://tech-insider.org/claude-duet-anthropic-opus-5-5-agent-vs-muse-2026/"
-    },
-    {
-      "rank": 4,
-      "title": "Manage AI agents from your iPhone: DigitalOcean Cuttlefish",
-      "angle": "DigitalOcean's new iPhone app lets you supervise Managed Agents on the go, a sign agent oversight is going mobile.",
+      "title": "Supervise AI agents from your phone (DigitalOcean Cuttlefish)",
+      "angle": "Show how an iPhone app lets you watch live agent sessions, approve or deny tool calls and stop runs remotely.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
-      "rank": 5,
-      "title": "November 2026 AI release roundup",
-      "angle": "Quick tour of this month's releases (GPT-Image 2.6, GPT-6 Cyber, Kimi K3.1 Pro open weights, Muse Spark 1.1), flagged as needing verification against official sources.",
+      "rank": 4,
+      "title": "Coding agent models: Cognition's SWE-2 Flash",
+      "angle": "A fast coding-agent model landed in the November release wave; show what beginners can build with agentic coding tools.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
+    },
+    {
+      "rank": 5,
+      "title": "AI productivity tools are becoming agents (Notion Custom Agents)",
+      "angle": "Productivity apps are shifting from assistants to systems that take action; show Notion Custom Agents as a practical example.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://www.taskade.com/blog/best-ai-tools-for-productivity"
     }
   ]
 }

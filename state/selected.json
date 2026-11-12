@@ -1,17 +1,14 @@
 {
-  "video_id": "YT_20261111_1522",
+  "video_id": "YT_20261112_1448",
   "topic": {
     "rank": 1,
-    "title": "Claude Duet: the AI agent that works while you're away",
-    "angle": "Anthropic's proactive agent app (research preview, Pro/Max) keeps working on your tasks in the background using connected apps and a cloud browser.",
+    "title": "GPT-5.6: OpenAI's agentic and coding push",
+    "angle": "Quick breakdown of what GPT-5.6 reportedly adds (huge context window, agent and coding focus) and what it means for everyday users.",
     "potential": "High",
-    "freshness": "Medium",
-    "source": "https://letsdatascience.com/news/anthropic-opens-claude-duet-research-preview-for-proactive-a-16522f5d"
+    "freshness": "High",
+    "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
   },
-  "status": "UPLOADED",
+  "status": "VIDEO_APPROVED",
   "approved_script_version": 1,
-  "approved_video_version": 1,
-  "youtube_video_id": "2mYUejC8D5I",
-  "youtube_url": "https://youtu.be/2mYUejC8D5I",
-  "youtube_privacy": "public"
+  "approved_video_version": 1
 }

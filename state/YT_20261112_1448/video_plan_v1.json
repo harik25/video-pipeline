@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261112_1448",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Everyone said GPT-5.6 would have a 1.5 million token window. That's not what shipped.",
+      "screen_text": "1.5M tokens? Not quite",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "data network"
+    },
+    {
+      "scene": 2,
+      "narration": "Instead, OpenAI released GPT-5.6 on July 9 as a family of three models: Sol, Terra, and Luna.",
+      "screen_text": "Sol. Terra. Luna.",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "futuristic city"
+    },
+    {
+      "scene": 3,
+      "narration": "Sol is the flagship. It has a context window of about 1.05 million tokens. That means it can read a huge project in one go.",
+      "screen_text": "Sol: ~1.05M context",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 4,
+      "narration": "Terra is the balanced, everyday model. Luna is the fast, lower-cost one.",
+      "screen_text": "Terra: balanced. Luna: fast",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "woman laptop cafe"
+    },
+    {
+      "scene": 5,
+      "narration": "All three are available in ChatGPT, Codex, and the OpenAI API.",
+      "screen_text": "ChatGPT, Codex, API",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "smartphone"
+    },
+    {
+      "scene": 6,
+      "narration": "Here's a simple way to use them. Try Luna for quick drafts and small tasks. Save Sol for hard coding and agent work.",
+      "screen_text": "Luna: quick. Sol: hard",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "typing laptop"
+    },
+    {
+      "scene": 7,
+      "narration": "Which one will you try first? Follow for more AI tools explained fast.",
+      "screen_text": "Follow for more AI",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "office meeting"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

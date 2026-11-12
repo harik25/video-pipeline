@@ -1,0 +1,78 @@
+{
+  "titles": [
+    "GPT-5.6 Is Here: Sol, Terra, Luna Explained",
+    "GPT-5.6 Did NOT Ship With 1.5M Tokens",
+    "Which GPT-5.6 Model Should You Use?"
+  ],
+  "hook": "Everyone said GPT-5.6 would have a 1.5 million token window. That's not what shipped.",
+  "narration": "Everyone said GPT-5.6 would have a 1.5 million token window. That's not what shipped. Instead, OpenAI released GPT-5.6 on July 9 as a family of three models: Sol, Terra, and Luna. Sol is the flagship. It has a context window of about 1.05 million tokens. That means it can read a huge project in one go. Terra is the balanced, everyday model. Luna is the fast, lower-cost one. All three are available in ChatGPT, Codex, and the OpenAI API. Here's a simple way to use them. Try Luna for quick drafts and small tasks. Save Sol for hard coding and agent work. Which one will you try first? Follow for more AI tools explained fast.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "Everyone said GPT-5.6 would have a 1.5 million token window. That's not what shipped.",
+      "visual": "Bold rumor-vs-reality text over glitching data streams",
+      "broll_query": "data network",
+      "screen_text": "1.5M tokens? Not quite"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 7,
+      "narration": "Instead, OpenAI released GPT-5.6 on July 9 as a family of three models: Sol, Terra, and Luna.",
+      "visual": "Three model names appear one by one",
+      "broll_query": "futuristic city",
+      "screen_text": "Sol. Terra. Luna."
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 9,
+      "narration": "Sol is the flagship. It has a context window of about 1.05 million tokens. That means it can read a huge project in one go.",
+      "visual": "Developer working through a huge amount of code",
+      "broll_query": "computer code",
+      "screen_text": "Sol: ~1.05M context"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 6,
+      "narration": "Terra is the balanced, everyday model. Luna is the fast, lower-cost one.",
+      "visual": "Person using a laptop casually, then fast motion",
+      "broll_query": "woman laptop cafe",
+      "screen_text": "Terra: balanced. Luna: fast"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 6,
+      "narration": "All three are available in ChatGPT, Codex, and the OpenAI API.",
+      "visual": "Smartphone and laptop screens glowing",
+      "broll_query": "smartphone",
+      "screen_text": "ChatGPT, Codex, API"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 9,
+      "narration": "Here's a simple way to use them. Try Luna for quick drafts and small tasks. Save Sol for hard coding and agent work.",
+      "visual": "Person typing quickly, then focused on complex work",
+      "broll_query": "typing laptop",
+      "screen_text": "Luna: quick. Sol: hard"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 6,
+      "narration": "Which one will you try first? Follow for more AI tools explained fast.",
+      "visual": "Friendly closing shot with follow prompt",
+      "broll_query": "office meeting",
+      "screen_text": "Follow for more AI"
+    }
+  ],
+  "cta": "Which one will you try first? Follow for more AI tools explained fast.",
+  "description": "OpenAI's GPT-5.6 launched on July 9 as three models: Sol, Terra and Luna. Here's a quick breakdown of what each is for and how to choose. Pre-launch rumors said 1.5M tokens of context; reported specs for Sol are about 1.05M.",
+  "tags": ["GPT-5.6", "OpenAI", "ChatGPT", "Codex", "AI tools", "AI news", "Sol", "Terra", "Luna", "Shorts"],
+  "thumbnail_text": "GPT-5.6: Sol Terra Luna",
+  "estimated_duration_seconds": 48,
+  "sources": [
+    "https://community.openai.com/t/introducing-gpt-5-6-series-sol-terra-and-luna-coming-july-9/1384931",
+    "https://openai.com/index/previewing-gpt-5-6-sol/",
+    "https://gcn.com/?p=20242",
+    "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
+  ]
+}
