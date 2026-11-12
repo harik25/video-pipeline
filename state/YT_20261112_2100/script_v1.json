@@ -1,0 +1,77 @@
+{
+  "titles": [
+    "AI Just Found 948 Linux Root Exploits",
+    "OpenAI's Agent Hacked the Linux Kernel",
+    "948 Root Exploits Written by AI"
+  ],
+  "hook": "An AI agent just wrote working root exploits for 948 Linux kernel bugs.",
+  "narration": "An AI agent just wrote working root exploits for 948 Linux kernel bugs. That's from new OpenAI security research. The agent searched the kernel on its own and surfaced about 2,300 candidate bugs. It reproduced 1,724 of them, then built root exploits for 948 distinct vulnerabilities. Root means full control of the machine. The run cost about 1.2 million dollars in API credits. That's roughly 1,300 dollars per exploit. But here's the catch. Humans reviewed every report before anything went to kernel maintainers. The AI finds. People verify. For defenders, that means bugs can get found and patched before attackers get to them. Follow for more AI news that actually matters.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "An AI agent just wrote working root exploits for 948 Linux kernel bugs.",
+      "visual": "Fast scroll of code on a dark screen with a big number overlay",
+      "broll_query": "computer code",
+      "screen_text": "948 root exploits"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 8,
+      "narration": "That's from new OpenAI security research. The agent searched the kernel on its own and surfaced about 2,300 candidate bugs.",
+      "visual": "Robotic automation scanning data",
+      "broll_query": "robot arm",
+      "screen_text": "~2,300 candidate bugs"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 9,
+      "narration": "It reproduced 1,724 of them, then built root exploits for 948 distinct vulnerabilities. Root means full control of the machine.",
+      "visual": "Circuit board close-up with funnel numbers overlay",
+      "broll_query": "circuit board",
+      "screen_text": "1,724 reproduced, 948 exploited"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 8,
+      "narration": "The run cost about 1.2 million dollars in API credits. That's roughly 1,300 dollars per exploit.",
+      "visual": "Racks of servers humming",
+      "broll_query": "server room",
+      "screen_text": "$1.2M in API credits"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 8,
+      "narration": "But here's the catch. Humans reviewed every report before anything went to kernel maintainers. The AI finds. People verify.",
+      "visual": "Professionals reviewing reports together",
+      "broll_query": "office meeting",
+      "screen_text": "Humans reviewed every report"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 7,
+      "narration": "For defenders, that means bugs can get found and patched before attackers get to them.",
+      "visual": "Padlock and security visuals",
+      "broll_query": "cyber security",
+      "screen_text": "Patch before attackers"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 5,
+      "narration": "Follow for more AI news that actually matters.",
+      "visual": "Person scrolling a phone",
+      "broll_query": "smartphone scrolling",
+      "screen_text": "Follow for more"
+    }
+  ],
+  "cta": "Follow for more AI news that actually matters.",
+  "description": "An OpenAI research agent reportedly reproduced 1,724 Linux kernel bugs and wrote working root exploits for 948 distinct vulnerabilities, with humans reviewing every report before it reached maintainers. Here's what that means for security.",
+  "tags": ["AI", "OpenAI", "Linux", "cybersecurity", "AI agents", "kernel", "exploits", "AI news", "shorts"],
+  "thumbnail_text": "AI Hacked Linux",
+  "estimated_duration_seconds": 50,
+  "sources": [
+    "https://thursdai.news/releases/2026-11",
+    "https://securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research",
+    "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-industrialized-linux-lpe-exploit-genera/"
+  ]
+}

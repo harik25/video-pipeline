@@ -1,12 +1,12 @@
 {
-  "video_id": "YT_20261112_1501",
+  "video_id": "YT_20261112_2100",
   "topic": {
     "rank": 1,
-    "title": "Claude's new office suite: Whiteboards, Sheets, Meetings",
-    "angle": "Quick tour of Anthropic's new Claude Whiteboards, Sheets, Data and Meetings tools and what they replace in your workday.",
+    "title": "OpenAI agent finds 948 Linux kernel exploits",
+    "angle": "An autonomous AI agent produced working root exploits for 948 Linux kernel vulnerabilities, so show what AI can do for security and why humans still review the reports.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/"
+    "source": "https://thursdai.news/releases/2026-11"
   },
   "status": "VIDEO_APPROVED",
   "approved_script_version": 1,

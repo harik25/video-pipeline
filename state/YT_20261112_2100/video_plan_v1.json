@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261112_2100",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "An AI agent just wrote working root exploits for 948 Linux kernel bugs.",
+      "screen_text": "948 root exploits",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 2,
+      "narration": "That's from new OpenAI security research. The agent searched the kernel on its own and surfaced about 2,300 candidate bugs.",
+      "screen_text": "~2,300 candidate bugs",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "robot arm"
+    },
+    {
+      "scene": 3,
+      "narration": "It reproduced 1,724 of them, then built root exploits for 948 distinct vulnerabilities. Root means full control of the machine.",
+      "screen_text": "1,724 reproduced, 948 exploited",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "circuit board"
+    },
+    {
+      "scene": 4,
+      "narration": "The run cost about 1.2 million dollars in API credits. That's roughly 1,300 dollars per exploit.",
+      "screen_text": "$1.2M in API credits",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "server room"
+    },
+    {
+      "scene": 5,
+      "narration": "But here's the catch. Humans reviewed every report before anything went to kernel maintainers. The AI finds. People verify.",
+      "screen_text": "Humans reviewed every report",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 6,
+      "narration": "For defenders, that means bugs can get found and patched before attackers get to them.",
+      "screen_text": "Patch before attackers",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "cyber security"
+    },
+    {
+      "scene": 7,
+      "narration": "Follow for more AI news that actually matters.",
+      "screen_text": "Follow for more",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "smartphone scrolling"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

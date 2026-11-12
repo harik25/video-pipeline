@@ -1,0 +1,66 @@
+{
+  "duration": 58.9,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 33.0,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "computer code",
+      "id": 847,
+      "url": "https://pixabay.com/videos/id-847/",
+      "author": "geralt"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "robot arm",
+      "id": 263398,
+      "url": "https://pixabay.com/videos/id-263398/",
+      "author": "AdisResic"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "circuit board",
+      "id": 47221,
+      "url": "https://pixabay.com/videos/id-47221/",
+      "author": "nanoslavic"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "server room",
+      "id": 345428,
+      "url": "https://pixabay.com/videos/id-345428/",
+      "author": "WhiteHatDesigner"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "office meeting",
+      "id": 2340,
+      "url": "https://pixabay.com/videos/id-2340/",
+      "author": "Life-Of-Vids"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "cyber security",
+      "id": 223248,
+      "url": "https://pixabay.com/videos/id-223248/",
+      "author": "NickyPe"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "smartphone scrolling",
+      "id": 375632,
+      "url": "https://pixabay.com/videos/id-375632/",
+      "author": "flutie8211"
+    }
+  ],
+  "warnings": []
+}
