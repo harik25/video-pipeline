@@ -1,0 +1,86 @@
+{
+  "titles": [
+    "AI Wrote 948 Linux Root Exploits",
+    "This AI Agent Hacked Linux 948 Times",
+    "$1.2M of AI Found 948 Kernel Bugs"
+  ],
+  "hook": "One AI agent just wrote working root exploits for 948 Linux bugs.",
+  "narration": "One AI agent just wrote working root exploits for 948 Linux bugs. OpenAI ran an autonomous pipeline against the Linux kernel. It flagged 2,308 possible flaws. It reproduced 1,724 of them. Then it built working root exploits for 948 distinct vulnerabilities. The bill was about 1.2 million dollars in API credits. That's roughly 1,279 dollars per exploit. Here's the important part. Humans reviewed every report before it went to the maintainers. The goal is fixing bugs, not breaking systems. Every exploit proves a flaw that can now be patched. But it shows how fast AI can now find and exploit weaknesses in code we all rely on. If you run Linux servers, keep your kernel updated. Follow for more AI news.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "One AI agent just wrote working root exploits for 948 Linux bugs.",
+      "visual": "Hands typing code on a dark screen",
+      "broll_query": "computer code",
+      "screen_text": "948 Linux exploits"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 8,
+      "narration": "OpenAI ran an autonomous pipeline against the Linux kernel. It flagged 2,308 possible flaws.",
+      "visual": "Server racks with blinking lights",
+      "broll_query": "server room",
+      "screen_text": "2,308 flaws flagged"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 9,
+      "narration": "It reproduced 1,724 of them. Then it built working root exploits for 948 distinct vulnerabilities.",
+      "visual": "Circuit board close-up",
+      "broll_query": "circuit board",
+      "screen_text": "948 root exploits"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 9,
+      "narration": "The bill was about 1.2 million dollars in API credits. That's roughly 1,279 dollars per exploit.",
+      "visual": "Stacks of cash counted",
+      "broll_query": "counting money",
+      "screen_text": "$1.2M in credits"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 10,
+      "narration": "Here's the important part. Humans reviewed every report before it went to the maintainers. The goal is fixing bugs, not breaking systems. Every exploit proves a flaw that can now be patched.",
+      "visual": "Team reviewing documents at a desk",
+      "broll_query": "office meeting",
+      "screen_text": "Humans review every report"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 9,
+      "narration": "But it shows how fast AI can now find and exploit weaknesses in code we all rely on. If you run Linux servers, keep your kernel updated.",
+      "visual": "Padlock and digital security graphics",
+      "broll_query": "cyber security",
+      "screen_text": "Update your kernel"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 3,
+      "narration": "Follow for more AI news.",
+      "visual": "Person looking at smartphone",
+      "broll_query": "smartphone scrolling",
+      "screen_text": "Follow for more"
+    }
+  ],
+  "cta": "Follow for more AI news.",
+  "description": "OpenAI reports an autonomous AI pipeline produced working root exploits for 948 Linux kernel vulnerabilities, at about $1.2M in API credits. Humans reviewed every report before it went to maintainers. Here's what it means for security.",
+  "tags": [
+    "AI",
+    "OpenAI",
+    "Linux",
+    "cybersecurity",
+    "kernel",
+    "AI agents",
+    "security",
+    "AI news"
+  ],
+  "thumbnail_text": "AI Hacked Linux 948x",
+  "estimated_duration_seconds": 53,
+  "sources": [
+    "https://thursdai.news/releases/2026-11",
+    "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
+    "https://www.csoonline.com/article/4245265/openai-built-an-ai-pipeline-to-find-exploit-and-patch-linux-flaws.html"
+  ]
+}

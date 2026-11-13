@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261113_2036",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "One AI agent just wrote working root exploits for 948 Linux bugs.",
+      "screen_text": "948 Linux exploits",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 2,
+      "narration": "OpenAI ran an autonomous pipeline against the Linux kernel. It flagged 2,308 possible flaws.",
+      "screen_text": "2,308 flaws flagged",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "server room"
+    },
+    {
+      "scene": 3,
+      "narration": "It reproduced 1,724 of them. Then it built working root exploits for 948 distinct vulnerabilities.",
+      "screen_text": "948 root exploits",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "circuit board"
+    },
+    {
+      "scene": 4,
+      "narration": "The bill was about 1.2 million dollars in API credits. That's roughly 1,279 dollars per exploit.",
+      "screen_text": "$1.2M in credits",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "counting money"
+    },
+    {
+      "scene": 5,
+      "narration": "Here's the important part. Humans reviewed every report before it went to the maintainers. The goal is fixing bugs, not breaking systems. Every exploit proves a flaw that can now be patched.",
+      "screen_text": "Humans review every report",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 6,
+      "narration": "But it shows how fast AI can now find and exploit weaknesses in code we all rely on. If you run Linux servers, keep your kernel updated.",
+      "screen_text": "Update your kernel",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "cyber security"
+    },
+    {
+      "scene": 7,
+      "narration": "Follow for more AI news.",
+      "screen_text": "Follow for more",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "smartphone scrolling"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

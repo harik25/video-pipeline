@@ -2,40 +2,40 @@
   "topics": [
     {
       "rank": 1,
-      "title": "OpenAI agent finds 948 Linux kernel exploits",
-      "angle": "An autonomous AI agent produced working root exploits for 948 Linux kernel vulnerabilities, so show what AI can do for security and why humans still review the reports.",
+      "title": "AI agent writes 948 Linux kernel exploits",
+      "angle": "One autonomous OpenAI agent run produced working root exploits for 948 kernel vulnerabilities for about $1.2M in API credits: what it means for security.",
       "potential": "High",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 2,
-      "title": "Kimi K3.1 Pro goes open weights",
-      "angle": "A 2.8-trillion-parameter open-weights model from Moonshot AI is now available, so explain what open weights mean for regular users.",
+      "title": "Kimi K3.1 Pro open weights: 2.8T parameters",
+      "angle": "A 2.8T-parameter open-weights model with a 1M-token context from Moonshot AI: what open models can do now.",
       "potential": "High",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 3,
-      "title": "AI rewrites another AI's brain: weight-space programming",
-      "angle": "MIT CSAIL had GPT-6 Astra edit a small Qwen model's weights directly, lifting its MATH-500 score from 7.9% to 48.1%, with no training run.",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
-    },
-    {
-      "rank": 4,
-      "title": "Siri can finally use your apps",
-      "angle": "Apple's iOS 27.3 developer betas let Siri trigger actions in any app through App Intents, so show what this could mean for voice automation.",
+      "title": "OpenAI Images 2.6: Flare and Sunburst",
+      "angle": "Two new image models, fast and high-quality, plus GIF generation in ChatGPT. Show a quick demo for beginners.",
       "potential": "High",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
+      "rank": 4,
+      "title": "Siri can use any app via App Intents",
+      "angle": "Apple's iOS 27.3 beta lets Siri act inside any app through App Intents, which could make the assistant far more useful.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://thursdai.news/releases/2026-11"
+    },
+    {
       "rank": 5,
-      "title": "DeepSeek turns chat prompts into plugins",
-      "angle": "DeepSeek's Harness Creator Mode lets you describe a tool in chat and get an installable plugin for its coding harness, so show a no-code automation idea.",
+      "title": "DeepSeek Harness Creator Mode",
+      "angle": "Turn a chat prompt into an installable coding-harness plugin, so anyone can build their own AI tools.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"

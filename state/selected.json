@@ -1,9 +1,9 @@
 {
-  "video_id": "YT_20261112_2100",
+  "video_id": "YT_20261113_2036",
   "topic": {
     "rank": 1,
-    "title": "OpenAI agent finds 948 Linux kernel exploits",
-    "angle": "An autonomous AI agent produced working root exploits for 948 Linux kernel vulnerabilities, so show what AI can do for security and why humans still review the reports.",
+    "title": "AI agent writes 948 Linux kernel exploits",
+    "angle": "One autonomous OpenAI agent run produced working root exploits for 948 kernel vulnerabilities for about $1.2M in API credits: what it means for security.",
     "potential": "High",
     "freshness": "High",
     "source": "https://thursdai.news/releases/2026-11"
