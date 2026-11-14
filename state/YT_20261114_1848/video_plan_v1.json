@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261114_1848",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "An AI agent just found 948 ways to take over Linux.",
+      "screen_text": "948 ways to root Linux",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "hacker typing"
+    },
+    {
+      "scene": 2,
+      "narration": "OpenAI ran one autonomous agent against the Linux kernel. It flagged 2,308 possible bugs.",
+      "screen_text": "2,308 possible bugs",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 3,
+      "narration": "It reproduced 1,724 of them, then wrote working root exploits for 948 distinct vulnerabilities.",
+      "screen_text": "1,724 reproduced",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "robot arm factory"
+    },
+    {
+      "scene": 4,
+      "narration": "Root means full control of the machine. And the exploits worked on a stock desktop with standard protections on.",
+      "screen_text": "Root = full control",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "desktop computer office"
+    },
+    {
+      "scene": 5,
+      "narration": "The run cost about 1.2 million dollars in API credits. That's roughly 1,279 dollars per exploit.",
+      "screen_text": "~$1.2M in API credits",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "money counting"
+    },
+    {
+      "scene": 6,
+      "narration": "Here's the good part. Humans reviewed every report before it went to kernel maintainers, so the bugs can be patched.",
+      "screen_text": "Humans reviewed every report",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 7,
+      "narration": "Bottom line: AI is getting seriously good at finding security holes. Keep your systems updated. Follow for more AI news, and tell me: scary or reassuring?",
+      "screen_text": "Scary or reassuring?",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "cyber security"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

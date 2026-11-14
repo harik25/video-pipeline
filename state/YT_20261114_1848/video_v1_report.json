@@ -1,0 +1,68 @@
+{
+  "duration": 63.1,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 33.2,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "hacker typing",
+      "id": 337175,
+      "url": "https://pixabay.com/videos/id-337175/",
+      "author": "cleverarti"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "computer code",
+      "id": 847,
+      "url": "https://pixabay.com/videos/id-847/",
+      "author": "geralt"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "robot arm factory",
+      "id": 160974,
+      "url": "https://pixabay.com/videos/id-160974/",
+      "author": "Dimitri_K"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "desktop computer office",
+      "id": 10822,
+      "url": "https://pixabay.com/videos/id-10822/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "money counting",
+      "id": 50622,
+      "url": "https://pixabay.com/videos/id-50622/",
+      "author": "Hassas_Arts"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "office meeting",
+      "id": 2340,
+      "url": "https://pixabay.com/videos/id-2340/",
+      "author": "Life-Of-Vids"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "cyber security",
+      "id": 223248,
+      "url": "https://pixabay.com/videos/id-223248/",
+      "author": "NickyPe"
+    }
+  ],
+  "warnings": [
+    "Longer than 60 seconds (63s)"
+  ]
+}

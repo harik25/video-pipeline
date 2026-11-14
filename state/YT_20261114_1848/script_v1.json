@@ -1,0 +1,77 @@
+{
+  "titles": [
+    "AI Agent Wrote 948 Linux Root Exploits",
+    "OpenAI's Agent Got Root on Linux 948 Ways",
+    "948 Linux Kernel Bugs Exploited by AI"
+  ],
+  "hook": "An AI agent just found 948 ways to take over Linux.",
+  "narration": "An AI agent just found 948 ways to take over Linux. OpenAI ran one autonomous agent against the Linux kernel. It flagged 2,308 possible bugs. It reproduced 1,724 of them, then wrote working root exploits for 948 distinct vulnerabilities. Root means full control of the machine. And the exploits worked on a stock desktop with standard protections on. The run cost about 1.2 million dollars in API credits. That's roughly 1,279 dollars per exploit. Here's the good part. Humans reviewed every report before it went to kernel maintainers, so the bugs can be patched. Bottom line: AI is getting seriously good at finding security holes. Keep your systems updated. Follow for more AI news, and tell me: scary or reassuring?",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "An AI agent just found 948 ways to take over Linux.",
+      "visual": "Hooded figure at a dark screen with scrolling code",
+      "broll_query": "hacker typing",
+      "screen_text": "948 ways to root Linux"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 8,
+      "narration": "OpenAI ran one autonomous agent against the Linux kernel. It flagged 2,308 possible bugs.",
+      "visual": "Lines of code scrolling on a monitor",
+      "broll_query": "computer code",
+      "screen_text": "2,308 possible bugs"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 8,
+      "narration": "It reproduced 1,724 of them, then wrote working root exploits for 948 distinct vulnerabilities.",
+      "visual": "Robot arm working in a factory, representing automation",
+      "broll_query": "robot arm factory",
+      "screen_text": "1,724 reproduced"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 8,
+      "narration": "Root means full control of the machine. And the exploits worked on a stock desktop with standard protections on.",
+      "visual": "Person at a desktop computer in an office",
+      "broll_query": "desktop computer office",
+      "screen_text": "Root = full control"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 8,
+      "narration": "The run cost about 1.2 million dollars in API credits. That's roughly 1,279 dollars per exploit.",
+      "visual": "Banknotes and a calculator on a desk",
+      "broll_query": "money counting",
+      "screen_text": "~$1.2M in API credits"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 9,
+      "narration": "Here's the good part. Humans reviewed every report before it went to kernel maintainers, so the bugs can be patched.",
+      "visual": "Team of engineers reviewing documents together",
+      "broll_query": "office meeting",
+      "screen_text": "Humans reviewed every report"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 9,
+      "narration": "Bottom line: AI is getting seriously good at finding security holes. Keep your systems updated. Follow for more AI news, and tell me: scary or reassuring?",
+      "visual": "Digital padlock over a glowing network",
+      "broll_query": "cyber security",
+      "screen_text": "Scary or reassuring?"
+    }
+  ],
+  "cta": "Follow for more AI news, and tell me: scary or reassuring?",
+  "description": "OpenAI reports an autonomous agent run against the Linux kernel that flagged 2,308 candidate bugs, reproduced 1,724, and produced working root exploits for 948 distinct vulnerabilities. Humans reviewed every report before it went to kernel maintainers. Here's what it means for security and AI capability.",
+  "tags": ["AI", "OpenAI", "Linux", "cybersecurity", "kernel", "AI agents", "vulnerabilities", "AI news", "shorts"],
+  "thumbnail_text": "AI Rooted Linux 948x",
+  "estimated_duration_seconds": 55,
+  "sources": [
+    "https://thursdai.news/releases/2026-11",
+    "https://securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research",
+    "https://www.helpnetsecurity.com/?p=390402"
+  ]
+}

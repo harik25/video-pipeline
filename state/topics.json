@@ -2,40 +2,40 @@
   "topics": [
     {
       "rank": 1,
-      "title": "AI agent writes 948 Linux kernel exploits",
-      "angle": "One autonomous OpenAI agent run produced working root exploits for 948 kernel vulnerabilities for about $1.2M in API credits: what it means for security.",
+      "title": "AI agent writes root exploits for 948 Linux kernel bugs",
+      "angle": "OpenAI's autonomous agent run produced working root exploits for 948 Linux kernel vulnerabilities, with humans reviewing before disclosure. What it means for security and for AI capability.",
       "potential": "High",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 2,
-      "title": "Kimi K3.1 Pro open weights: 2.8T parameters",
-      "angle": "A 2.8T-parameter open-weights model with a 1M-token context from Moonshot AI: what open models can do now.",
+      "title": "Kimi K3.1 Pro goes open weights: 2.8T parameters",
+      "angle": "Moonshot released a 2.8T-parameter mixture-of-experts model (104B active) as open weights. Explain why a model this big matters for open-source AI.",
       "potential": "High",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 3,
-      "title": "OpenAI Images 2.6: Flare and Sunburst",
-      "angle": "Two new image models, fast and high-quality, plus GIF generation in ChatGPT. Show a quick demo for beginners.",
+      "title": "OpenAI Images 2.6 adds GIFs and SVG export",
+      "angle": "New Flare and Sunburst image models in the API, plus GIF generation and SVG export in ChatGPT. Show quick practical uses for creators.",
       "potential": "High",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
     },
     {
       "rank": 4,
-      "title": "Siri can use any app via App Intents",
-      "angle": "Apple's iOS 27.3 beta lets Siri act inside any app through App Intents, which could make the assistant far more useful.",
+      "title": "Control your AI agents from your phone",
+      "angle": "DigitalOcean's Cuttlefish iPhone app lets you watch live agent sessions, approve or deny tool calls and stop them remotely. This is a beginner-friendly look at supervising agents.",
       "potential": "Medium",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://aiagentstore.ai/ai-agent-news/2026-november"
     },
     {
       "rank": 5,
-      "title": "DeepSeek Harness Creator Mode",
-      "angle": "Turn a chat prompt into an installable coding-harness plugin, so anyone can build their own AI tools.",
+      "title": "AI edits another model's weights: 7.9% to 48.1% on MATH-500",
+      "angle": "MIT CSAIL had GPT-6 Astra edit Qwen3.5-0.8B's weights directly, with no training, and its MATH-500 score jumped. Explain the idea in 30 seconds.",
       "potential": "Medium",
       "freshness": "High",
       "source": "https://thursdai.news/releases/2026-11"
