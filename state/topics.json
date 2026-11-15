@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "AI agent writes root exploits for 948 Linux kernel bugs",
-      "angle": "OpenAI's autonomous agent run produced working root exploits for 948 Linux kernel vulnerabilities, with humans reviewing before disclosure. What it means for security and for AI capability.",
+      "title": "Control AI agents from your iPhone",
+      "angle": "DigitalOcean's Cuttlefish app lets you watch live agent sessions, approve or reject tool calls and halt runs from your phone.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     },
     {
       "rank": 2,
-      "title": "Kimi K3.1 Pro goes open weights: 2.8T parameters",
-      "angle": "Moonshot released a 2.8T-parameter mixture-of-experts model (104B active) as open weights. Explain why a model this big matters for open-source AI.",
+      "title": "Google's Gemini 4 Carbon goes to cyber defenders first",
+      "angle": "Explain why Google is limiting its new Gemini 4 Carbon model to trusted security teams and what that means for frontier AI.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://lablab.ai/ai-articles/this-week-in-ai-2026-11-02"
     },
     {
       "rank": 3,
-      "title": "OpenAI Images 2.6 adds GIFs and SVG export",
-      "angle": "New Flare and Sunburst image models in the API, plus GIF generation and SVG export in ChatGPT. Show quick practical uses for creators.",
-      "potential": "High",
+      "title": "OpenAI, Google, Microsoft and Anthropic agree to a shared AI training robots.txt token",
+      "angle": "Website owners will soon get a standard way to opt out of AI training; here is what it does and when it arrives.",
+      "potential": "Medium",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://lablab.ai/ai-articles/this-week-in-ai-2026-11-02"
     },
     {
       "rank": 4,
-      "title": "Control your AI agents from your phone",
-      "angle": "DigitalOcean's Cuttlefish iPhone app lets you watch live agent sessions, approve or deny tool calls and stop them remotely. This is a beginner-friendly look at supervising agents.",
+      "title": "Agents that talk to each other: A2A and MCP go enterprise",
+      "angle": "Show in simple terms how A2A and MCP let AI agents connect, using ServiceNow's support as the example.",
       "potential": "Medium",
-      "freshness": "High",
-      "source": "https://aiagentstore.ai/ai-agent-news/2026-november"
+      "freshness": "Medium",
+      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
     },
     {
       "rank": 5,
-      "title": "AI edits another model's weights: 7.9% to 48.1% on MATH-500",
-      "angle": "MIT CSAIL had GPT-6 Astra edit Qwen3.5-0.8B's weights directly, with no training, and its MATH-500 score jumped. Explain the idea in 30 seconds.",
+      "title": "Redis Iris gives AI agents memory and routing",
+      "angle": "Quick tour of the six new Iris features, such as Agent Memory and Agent Mesh, and why agents forget without them.",
       "potential": "Medium",
       "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
+      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
     }
   ]
 }

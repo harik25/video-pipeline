@@ -1,12 +1,12 @@
 {
-  "video_id": "YT_20261114_1848",
+  "video_id": "YT_20261115_1927",
   "topic": {
     "rank": 1,
-    "title": "AI agent writes root exploits for 948 Linux kernel bugs",
-    "angle": "OpenAI's autonomous agent run produced working root exploits for 948 Linux kernel vulnerabilities, with humans reviewing before disclosure. What it means for security and for AI capability.",
+    "title": "Control AI agents from your iPhone",
+    "angle": "DigitalOcean's Cuttlefish app lets you watch live agent sessions, approve or reject tool calls and halt runs from your phone.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://thursdai.news/releases/2026-11"
+    "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
   },
   "status": "VIDEO_APPROVED",
   "approved_script_version": 1,

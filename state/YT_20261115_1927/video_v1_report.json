@@ -1,0 +1,66 @@
+{
+  "duration": 57.2,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 30.6,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "man walking phone",
+      "id": 202753,
+      "url": "https://pixabay.com/videos/id-202753/",
+      "author": "Matthias_Groeneveld"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "smartphone hand",
+      "id": 83865,
+      "url": "https://pixabay.com/videos/id-83865/",
+      "author": "SYG_Anime"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "computer code",
+      "id": 847,
+      "url": "https://pixabay.com/videos/id-847/",
+      "author": "geralt"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "phone notification",
+      "id": 345076,
+      "url": "https://pixabay.com/videos/id-345076/",
+      "author": "doktorkleinmusic"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "face recognition",
+      "id": 69951,
+      "url": "https://pixabay.com/videos/id-69951/",
+      "author": "Gam-Ol"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "server room",
+      "id": 345428,
+      "url": "https://pixabay.com/videos/id-345428/",
+      "author": "WhiteHatDesigner"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "typing laptop",
+      "id": 10822,
+      "url": "https://pixabay.com/videos/id-10822/",
+      "author": "Coverr-Free-Footage"
+    }
+  ],
+  "warnings": []
+}

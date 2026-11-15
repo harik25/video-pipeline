@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261115_1927",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Your AI agent just asked permission to run a command, and you're nowhere near your laptop.",
+      "screen_text": "Agent needs approval!",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "man walking phone"
+    },
+    {
+      "scene": 2,
+      "narration": "DigitalOcean built an iPhone app called Cuttlefish to fix exactly that.",
+      "screen_text": "Cuttlefish for iPhone",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "smartphone hand"
+    },
+    {
+      "scene": 3,
+      "narration": "It lets you watch your agent work live. You see its replies, its reasoning, and every tool call.",
+      "screen_text": "Watch agents live",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 4,
+      "narration": "When the agent needs a go-ahead, you get a notification. Tap it, and you see the full command, file path, or diff before you decide.",
+      "screen_text": "See the full command",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "phone notification"
+    },
+    {
+      "scene": 5,
+      "narration": "Approve it, or deny it. Risky requests even need Face ID or your passcode.",
+      "screen_text": "Approve or deny",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "face recognition"
+    },
+    {
+      "scene": 6,
+      "narration": "The agents run in the cloud, so sessions keep going even if your phone is locked or offline. It works with agents like Claude Code, Codex, and OpenCode on DigitalOcean's Harness Runtime.",
+      "screen_text": "Runs in the cloud",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "server room"
+    },
+    {
+      "scene": 7,
+      "narration": "It's still a preview, so expect rough edges. Follow for more AI tools that save you time.",
+      "screen_text": "Follow for more AI",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "typing laptop"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

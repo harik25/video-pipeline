@@ -1,0 +1,77 @@
+{
+  "titles": [
+    "Approve AI Agent Actions From Your iPhone",
+    "This iPhone App Keeps Your AI Agents in Check",
+    "Control AI Agents From Your Pocket"
+  ],
+  "hook": "Your AI agent just asked permission to run a command, and you're nowhere near your laptop.",
+  "narration": "Your AI agent just asked permission to run a command, and you're nowhere near your laptop. DigitalOcean built an iPhone app called Cuttlefish to fix exactly that. It lets you watch your agent work live. You see its replies, its reasoning, and every tool call. When the agent needs a go-ahead, you get a notification. Tap it, and you see the full command, file path, or diff before you decide. Approve it, or deny it. Risky requests even need Face ID or your passcode. The agents run in the cloud, so sessions keep going even if your phone is locked or offline. It works with agents like Claude Code, Codex, and OpenCode on DigitalOcean's Harness Runtime. It's still a preview, so expect rough edges. Follow for more AI tools that save you time.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 6,
+      "narration": "Your AI agent just asked permission to run a command, and you're nowhere near your laptop.",
+      "visual": "Person walking outside checking a phone, laptop left behind on a desk",
+      "broll_query": "man walking phone",
+      "screen_text": "Agent needs approval!"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 4,
+      "narration": "DigitalOcean built an iPhone app called Cuttlefish to fix exactly that.",
+      "visual": "Hand holding a smartphone, scrolling an app",
+      "broll_query": "smartphone hand",
+      "screen_text": "Cuttlefish for iPhone"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 6,
+      "narration": "It lets you watch your agent work live. You see its replies, its reasoning, and every tool call.",
+      "visual": "Code scrolling on a screen",
+      "broll_query": "computer code",
+      "screen_text": "Watch agents live"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 9,
+      "narration": "When the agent needs a go-ahead, you get a notification. Tap it, and you see the full command, file path, or diff before you decide.",
+      "visual": "Finger tapping a phone notification",
+      "broll_query": "phone notification",
+      "screen_text": "See the full command"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 6,
+      "narration": "Approve it, or deny it. Risky requests even need Face ID or your passcode.",
+      "visual": "Face unlocking a phone",
+      "broll_query": "face recognition",
+      "screen_text": "Approve or deny"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 12,
+      "narration": "The agents run in the cloud, so sessions keep going even if your phone is locked or offline. It works with agents like Claude Code, Codex, and OpenCode on DigitalOcean's Harness Runtime.",
+      "visual": "Rows of servers in a data center",
+      "broll_query": "server room",
+      "screen_text": "Runs in the cloud"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 8,
+      "narration": "It's still a preview, so expect rough edges. Follow for more AI tools that save you time.",
+      "visual": "Professional working on a laptop in a bright office",
+      "broll_query": "typing laptop",
+      "screen_text": "Follow for more AI"
+    }
+  ],
+  "cta": "Follow for more AI tools that save you time.",
+  "description": "DigitalOcean's Cuttlefish is an iPhone app for supervising AI agents running on its Harness Runtime. Watch live sessions, review the full command or diff, and approve or deny tool calls from anywhere. It's currently a preview.",
+  "tags": ["AI agents", "DigitalOcean", "Cuttlefish", "iPhone", "AI tools", "automation", "Claude Code", "Codex", "developer tools", "shorts"],
+  "thumbnail_text": "Control AI From iPhone",
+  "estimated_duration_seconds": 51,
+  "sources": [
+    "https://digitalocean.com/blog/introducing-cuttlefish",
+    "https://docs.digitalocean.com/products/managed-agents/agent-harness-runtime/how-to/use-cuttlefish-ios-app/",
+    "https://www.digitalocean.com/legal/cuttlefish-preview-terms"
+  ]
+}
