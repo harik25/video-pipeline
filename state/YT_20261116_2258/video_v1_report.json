@@ -1,0 +1,66 @@
+{
+  "duration": 53.0,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 25.3,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "sleeping laptop night",
+      "id": 200882,
+      "url": "https://pixabay.com/videos/id-200882/",
+      "author": "sun4real"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "office meeting",
+      "id": 2340,
+      "url": "https://pixabay.com/videos/id-2340/",
+      "author": "Life-Of-Vids"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "server room",
+      "id": 345428,
+      "url": "https://pixabay.com/videos/id-345428/",
+      "author": "WhiteHatDesigner"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "morning coffee phone",
+      "id": 27230,
+      "url": "https://pixabay.com/videos/id-27230/",
+      "author": "jeffjacobs1990"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "cyber security",
+      "id": 223248,
+      "url": "https://pixabay.com/videos/id-223248/",
+      "author": "NickyPe"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "smartphone typing",
+      "id": 3176,
+      "url": "https://pixabay.com/videos/id-3176/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "woman laptop cafe",
+      "id": 47158,
+      "url": "https://pixabay.com/videos/id-47158/",
+      "author": "Engin_Akyurt"
+    }
+  ],
+  "warnings": []
+}

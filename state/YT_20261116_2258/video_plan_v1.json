@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261116_2258",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Imagine an AI that starts working before you even ask.",
+      "screen_text": "AI that acts first",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "sleeping laptop night"
+    },
+    {
+      "scene": 2,
+      "narration": "Anthropic just opened a research preview of Claude Duet, an always-on agent. Think of it as a coworker who never logs off.",
+      "screen_text": "Claude Duet preview",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 3,
+      "narration": "It runs in the background on its own cloud computer, watching your email, calendar and invoices.",
+      "screen_text": "Email. Calendar. Invoices.",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "server room"
+    },
+    {
+      "scene": 4,
+      "narration": "Each morning, it sends a brief of what needs your attention. No prompt needed.",
+      "screen_text": "Morning brief",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "morning coffee phone"
+    },
+    {
+      "scene": 5,
+      "narration": "Before it sends, pays, signs or deletes anything, it asks you first. Anthropic says it has safeguards against prompt injection and data leaks.",
+      "screen_text": "It asks before acting",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "cyber security"
+    },
+    {
+      "scene": 6,
+      "narration": "Right now, it's a waitlist for US Pro and Max subscribers on iOS, Android and the web.",
+      "screen_text": "Waitlist: Pro and Max",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "smartphone typing"
+    },
+    {
+      "scene": 7,
+      "narration": "Would you trust an agent with your inbox? Tell me in the comments, and follow for more AI tools.",
+      "screen_text": "Would you trust it?",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "woman laptop cafe"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

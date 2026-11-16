@@ -1,13 +1,14 @@
 {
-  "video_id": "YT_20261116_0947",
+  "video_id": "YT_20261116_2258",
   "topic": {
     "rank": 1,
-    "title": "Mistral Managed Agents and Workflows",
-    "angle": "Show how Mistral Studio now lets you build and run managed AI agents and automated workflows without writing infrastructure.",
+    "title": "Claude Duet: Always-On AI Agent",
+    "angle": "Anthropic is rolling out Claude Duet, an always-on proactive agent for paid subscribers - explain what an AI that acts without being asked means for your workflow.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
+    "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
   },
-  "status": "SCRIPT_APPROVED",
-  "approved_script_version": 1
+  "status": "VIDEO_APPROVED",
+  "approved_script_version": 1,
+  "approved_video_version": 1
 }

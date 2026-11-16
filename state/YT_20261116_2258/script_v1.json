@@ -1,0 +1,20 @@
+{
+  "titles": ["Claude Duet: The AI That Works Without Being Asked", "Anthropic's Always-On AI Agent Explained", "An AI Coworker That Never Logs Off?"],
+  "hook": "Imagine an AI that starts working before you even ask.",
+  "narration": "Imagine an AI that starts working before you even ask. Anthropic just opened a research preview of Claude Duet, an always-on agent. Think of it as a coworker who never logs off. It runs in the background on its own cloud computer, watching your email, calendar and invoices. Each morning, it sends a brief of what needs your attention. No prompt needed. Before it sends, pays, signs or deletes anything, it asks you first. Anthropic says it has safeguards against prompt injection and data leaks. Right now, it's a waitlist for US Pro and Max subscribers on iOS, Android and the web. Would you trust an agent with your inbox? Tell me in the comments, and follow for more AI tools.",
+  "scenes": [
+    {"scene": 1, "duration_seconds": 4, "narration": "Imagine an AI that starts working before you even ask.", "visual": "Person asleep while laptop glows with activity", "broll_query": "sleeping laptop night", "screen_text": "AI that acts first"},
+    {"scene": 2, "duration_seconds": 8, "narration": "Anthropic just opened a research preview of Claude Duet, an always-on agent. Think of it as a coworker who never logs off.", "visual": "Office worker at desk with glowing screens", "broll_query": "office meeting", "screen_text": "Claude Duet preview"},
+    {"scene": 3, "duration_seconds": 8, "narration": "It runs in the background on its own cloud computer, watching your email, calendar and invoices.", "visual": "Server racks with blinking lights", "broll_query": "server room", "screen_text": "Email. Calendar. Invoices."},
+    {"scene": 4, "duration_seconds": 6, "narration": "Each morning, it sends a brief of what needs your attention. No prompt needed.", "visual": "Person checking phone with coffee", "broll_query": "morning coffee phone", "screen_text": "Morning brief"},
+    {"scene": 5, "duration_seconds": 11, "narration": "Before it sends, pays, signs or deletes anything, it asks you first. Anthropic says it has safeguards against prompt injection and data leaks.", "visual": "Digital padlock and security visuals", "broll_query": "cyber security", "screen_text": "It asks before acting"},
+    {"scene": 6, "duration_seconds": 9, "narration": "Right now, it's a waitlist for US Pro and Max subscribers on iOS, Android and the web.", "visual": "Hands using smartphone and laptop", "broll_query": "smartphone typing", "screen_text": "Waitlist: Pro and Max"},
+    {"scene": 7, "duration_seconds": 8, "narration": "Would you trust an agent with your inbox? Tell me in the comments, and follow for more AI tools.", "visual": "Woman thinking at laptop in cafe", "broll_query": "woman laptop cafe", "screen_text": "Would you trust it?"}
+  ],
+  "cta": "Would you trust an agent with your inbox? Tell me in the comments, and follow for more AI tools.",
+  "description": "Anthropic has opened a research preview of Claude Duet, an always-on agent that watches your email, calendar and invoices and asks before it acts. Here is what it does and who can join the waitlist. Follow for more AI tools and automation.",
+  "tags": ["Claude Duet", "Anthropic", "AI agent", "Claude", "AI automation", "AI tools", "productivity", "proactive AI"],
+  "thumbnail_text": "AI Acts First",
+  "estimated_duration_seconds": 54,
+  "sources": ["https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/", "https://betanews.com/article/proactive-ai-agent-claude-duet/", "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"]
+}

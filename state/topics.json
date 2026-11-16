@@ -1,44 +1,7 @@
-{
-  "topics": [
-    {
-      "rank": 1,
-      "title": "Mistral Managed Agents and Workflows",
-      "angle": "Show how Mistral Studio now lets you build and run managed AI agents and automated workflows without writing infrastructure.",
-      "potential": "High",
-      "freshness": "High",
-      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
-    },
-    {
-      "rank": 2,
-      "title": "Approve your AI agent's actions from your phone",
-      "angle": "DigitalOcean's Cuttlefish app lets you watch live agent sessions, approve or deny tool calls, and stop runs from an iPhone.",
-      "potential": "High",
-      "freshness": "High",
-      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
-    },
-    {
-      "rank": 3,
-      "title": "Cognition SWE-2 Flash and GPT-6 Cyber",
-      "angle": "Quick rundown of this month's new coding and security models and what they mean for developers.",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://thursdai.news/releases/2026-11"
-    },
-    {
-      "rank": 4,
-      "title": "Snowflake Business Ontology and Cortex AI Gateway",
-      "angle": "Explain how giving agents shared business context and cost caps makes enterprise AI agents more reliable.",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://blog.mean.ceo/ai-product-launches-news-november-2026/"
-    },
-    {
-      "rank": 5,
-      "title": "Open-weight models keep advancing: Kimi and DeepSeek",
-      "angle": "Show why open-weight models from Moonshot and DeepSeek keep closing the gap with closed frontier models.",
-      "potential": "Medium",
-      "freshness": "Medium",
-      "source": "https://thesequence.substack.com/p/the-sequence-radar-849-last-week"
-    }
-  ]
-}
+{"topics":[
+{"rank":1,"title":"Claude Duet: Always-On AI Agent","angle":"Anthropic is rolling out Claude Duet, an always-on proactive agent for paid subscribers - explain what an AI that acts without being asked means for your workflow.","potential":"High","freshness":"High","source":"https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"},
+{"rank":2,"title":"Tencent Hy4 Can Operate Your Computer","angle":"Tencent's new Hy4 mixture-of-experts model pairs visual understanding with computer operation skills - show why computer-use models keep spreading.","potential":"Medium","freshness":"High","source":"https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"},
+{"rank":3,"title":"Mistral Managed Agents and Workflows","angle":"Mistral Studio added Managed Agents and Apps in public preview and made Workflows generally available - a quick look at building agents without infrastructure.","potential":"Medium","freshness":"High","source":"https://blog.mean.ceo/ai-agents-news-november-2026/"},
+{"rank":4,"title":"Supervise AI Agents From Your Phone","angle":"DigitalOcean's Cuttlefish lets you monitor and control AI agents from an iPhone - the case for managing agents on the go.","potential":"Medium","freshness":"High","source":"https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"},
+{"rank":5,"title":"Securing AI Agents: Cloudflare and Sysdig","angle":"As agents roam the web, Cloudflare added personal-agent analytics and access controls while Sysdig launched AI Defense - why agent security is the next big thing.","potential":"Medium","freshness":"High","source":"https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"}
+]}
