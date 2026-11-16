@@ -8,5 +8,6 @@
     "freshness": "High",
     "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
   },
-  "status": "TOPIC_APPROVED"
+  "status": "SCRIPT_APPROVED",
+  "approved_script_version": 1
 }
