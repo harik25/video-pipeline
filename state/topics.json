@@ -2,43 +2,43 @@
   "topics": [
     {
       "rank": 1,
-      "title": "Control AI agents from your iPhone",
-      "angle": "DigitalOcean's Cuttlefish app lets you watch live agent sessions, approve or reject tool calls and halt runs from your phone.",
+      "title": "Mistral Managed Agents and Workflows",
+      "angle": "Show how Mistral Studio now lets you build and run managed AI agents and automated workflows without writing infrastructure.",
       "potential": "High",
       "freshness": "High",
-      "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
-    },
-    {
-      "rank": 2,
-      "title": "Google's Gemini 4 Carbon goes to cyber defenders first",
-      "angle": "Explain why Google is limiting its new Gemini 4 Carbon model to trusted security teams and what that means for frontier AI.",
-      "potential": "High",
-      "freshness": "High",
-      "source": "https://lablab.ai/ai-articles/this-week-in-ai-2026-11-02"
-    },
-    {
-      "rank": 3,
-      "title": "OpenAI, Google, Microsoft and Anthropic agree to a shared AI training robots.txt token",
-      "angle": "Website owners will soon get a standard way to opt out of AI training; here is what it does and when it arrives.",
-      "potential": "Medium",
-      "freshness": "High",
-      "source": "https://lablab.ai/ai-articles/this-week-in-ai-2026-11-02"
-    },
-    {
-      "rank": 4,
-      "title": "Agents that talk to each other: A2A and MCP go enterprise",
-      "angle": "Show in simple terms how A2A and MCP let AI agents connect, using ServiceNow's support as the example.",
-      "potential": "Medium",
-      "freshness": "Medium",
       "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
     },
     {
-      "rank": 5,
-      "title": "Redis Iris gives AI agents memory and routing",
-      "angle": "Quick tour of the six new Iris features, such as Agent Memory and Agent Mesh, and why agents forget without them.",
-      "potential": "Medium",
+      "rank": 2,
+      "title": "Approve your AI agent's actions from your phone",
+      "angle": "DigitalOcean's Cuttlefish app lets you watch live agent sessions, approve or deny tool calls, and stop runs from an iPhone.",
+      "potential": "High",
       "freshness": "High",
       "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
+    },
+    {
+      "rank": 3,
+      "title": "Cognition SWE-2 Flash and GPT-6 Cyber",
+      "angle": "Quick rundown of this month's new coding and security models and what they mean for developers.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://thursdai.news/releases/2026-11"
+    },
+    {
+      "rank": 4,
+      "title": "Snowflake Business Ontology and Cortex AI Gateway",
+      "angle": "Explain how giving agents shared business context and cost caps makes enterprise AI agents more reliable.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://blog.mean.ceo/ai-product-launches-news-november-2026/"
+    },
+    {
+      "rank": 5,
+      "title": "Open-weight models keep advancing: Kimi and DeepSeek",
+      "angle": "Show why open-weight models from Moonshot and DeepSeek keep closing the gap with closed frontier models.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://thesequence.substack.com/p/the-sequence-radar-849-last-week"
     }
   ]
 }
