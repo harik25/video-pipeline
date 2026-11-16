@@ -1,14 +1,12 @@
 {
-  "video_id": "YT_20261115_1927",
+  "video_id": "YT_20261116_0947",
   "topic": {
     "rank": 1,
-    "title": "Control AI agents from your iPhone",
-    "angle": "DigitalOcean's Cuttlefish app lets you watch live agent sessions, approve or reject tool calls and halt runs from your phone.",
+    "title": "Mistral Managed Agents and Workflows",
+    "angle": "Show how Mistral Studio now lets you build and run managed AI agents and automated workflows without writing infrastructure.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-06"
+    "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
   },
-  "status": "VIDEO_APPROVED",
-  "approved_script_version": 1,
-  "approved_video_version": 1
+  "status": "TOPIC_APPROVED"
 }
