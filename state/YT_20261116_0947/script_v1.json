@@ -1,0 +1,77 @@
+{
+  "titles": [
+    "Mistral Just Made AI Agents Easy",
+    "Run AI Agents Without Infrastructure",
+    "Mistral Studio's New Agent Upgrade"
+  ],
+  "hook": "Mistral just made AI agents way easier to run.",
+  "narration": "Mistral just made AI agents way easier to run. On November fifth, it added managed agents, apps and workflows to Mistral Studio. Managed agents tackle multi-step tasks, with sandboxes, tools and subagents. Studio manages the runtime, so you skip the infrastructure headaches. You define an agent once in Python. Then run it on your laptop, on your own server, or on Mistral's cloud. Same code every time. Workflows handle retries, scheduling and monitoring for you. Imagine a weekly report that builds itself, and waits for your approval before sending. One catch. Managed agents are still in public preview, so details can change. Follow for more AI automation tips you can actually use.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 4,
+      "narration": "Mistral just made AI agents way easier to run.",
+      "visual": "Robot working at a desk with glowing interface",
+      "broll_query": "robot",
+      "screen_text": "AI agents, made easy"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 5,
+      "narration": "On November fifth, it added managed agents, apps and workflows to Mistral Studio.",
+      "visual": "Person typing on a laptop, code on screen",
+      "broll_query": "typing laptop",
+      "screen_text": "Nov 5: Mistral Studio update"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 9,
+      "narration": "Managed agents tackle multi-step tasks, with sandboxes, tools and subagents. Studio manages the runtime, so you skip the infrastructure headaches.",
+      "visual": "Server room with blinking lights",
+      "broll_query": "server room",
+      "screen_text": "Studio runs the runtime"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 9,
+      "narration": "You define an agent once in Python. Then run it on your laptop, on your own server, or on Mistral's cloud. Same code every time.",
+      "visual": "Close-up of code scrolling on a monitor",
+      "broll_query": "computer code",
+      "screen_text": "Write once, run anywhere"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 10,
+      "narration": "Workflows handle retries, scheduling and monitoring for you. Imagine a weekly report that builds itself, and waits for your approval before sending.",
+      "visual": "Professional reviewing a report at a desk",
+      "broll_query": "office meeting",
+      "screen_text": "Retries, scheduling, monitoring"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 6,
+      "narration": "One catch. Managed agents are still in public preview, so details can change.",
+      "visual": "Warning light or caution sign",
+      "broll_query": "data network",
+      "screen_text": "Still in public preview"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 5,
+      "narration": "Follow for more AI automation tips you can actually use.",
+      "visual": "Person holding smartphone, scrolling",
+      "broll_query": "smartphone",
+      "screen_text": "Follow for more AI tips"
+    }
+  ],
+  "cta": "Follow for more AI automation tips you can actually use.",
+  "description": "Mistral expanded Mistral Studio with managed agents, apps and workflows. Here is what it means for building and running AI automation without managing infrastructure. Managed agents are in public preview, so check the official docs for current details.",
+  "tags": ["Mistral", "Mistral Studio", "AI agents", "managed agents", "workflows", "AI automation", "MCP", "Python", "shorts"],
+  "thumbnail_text": "Mistral Agents Made Easy",
+  "estimated_duration_seconds": 48,
+  "sources": [
+    "https://letsdatascience.com/news/mistral-expands-studio-with-managed-agents-workflows-and-app-2bc33868",
+    "https://docs.mistral.ai/studio/workflows/getting-started/overview",
+    "https://docs.mistral.ai/studio/overview"
+  ]
+}
