@@ -1,0 +1,71 @@
+{
+  "video_id": "YT_20261117_2152",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "Your AI forgets things. A bigger context window fixes that.",
+      "screen_text": "AI forgets. Bigger memory.",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "sad woman laptop"
+    },
+    {
+      "scene": 2,
+      "narration": "Reports say OpenAI's GPT-5.6 could handle one and a half million tokens at once.",
+      "screen_text": "1.5M tokens?",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "data network"
+    },
+    {
+      "scene": 3,
+      "narration": "A token is a small piece of a word. That's well over a thousand pages in a single chat.",
+      "screen_text": "Over 1,000 pages",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "stack books"
+    },
+    {
+      "scene": 4,
+      "narration": "Imagine dropping in a whole codebase, a year of emails, or a stack of contracts, and asking questions about all of it. That means no more copy-pasting small chunks.",
+      "screen_text": "Ask about everything",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 5,
+      "narration": "Now, a caution. That number came from leaks and testing, so official specs may differ. Check OpenAI's docs before you build on it.",
+      "screen_text": "Not confirmed yet",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "cyber security"
+    },
+    {
+      "scene": 6,
+      "narration": "Bigger memory doesn't mean perfect answers, either. Want AI news without the hype? Follow for more.",
+      "screen_text": "Follow for more",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "smartphone scrolling"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

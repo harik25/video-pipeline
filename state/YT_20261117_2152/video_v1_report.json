@@ -1,0 +1,58 @@
+{
+  "duration": 51.7,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 29.4,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "sad woman laptop",
+      "id": 83875,
+      "url": "https://pixabay.com/videos/id-83875/",
+      "author": "SYG_Anime"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "data network",
+      "id": 14900,
+      "url": "https://pixabay.com/videos/id-14900/",
+      "author": "cipnt"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "stack books",
+      "id": 96690,
+      "url": "https://pixabay.com/videos/id-96690/",
+      "author": "tommyvideo"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "computer code",
+      "id": 847,
+      "url": "https://pixabay.com/videos/id-847/",
+      "author": "geralt"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "cyber security",
+      "id": 223248,
+      "url": "https://pixabay.com/videos/id-223248/",
+      "author": "NickyPe"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "smartphone scrolling",
+      "id": 375632,
+      "url": "https://pixabay.com/videos/id-375632/",
+      "author": "flutie8211"
+    }
+  ],
+  "warnings": []
+}

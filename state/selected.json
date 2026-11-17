@@ -1,12 +1,12 @@
 {
-  "video_id": "YT_20261116_2258",
+  "video_id": "YT_20261117_2152",
   "topic": {
     "rank": 1,
-    "title": "Claude Duet: Always-On AI Agent",
-    "angle": "Anthropic is rolling out Claude Duet, an always-on proactive agent for paid subscribers - explain what an AI that acts without being asked means for your workflow.",
+    "title": "OpenAI GPT-5.6 and 1.5M token context",
+    "angle": "Explain what a 1.5M-token context window means for everyday users and what GPT-5.6 changes.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-4-2026"
+    "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
   },
   "status": "VIDEO_APPROVED",
   "approved_script_version": 1,

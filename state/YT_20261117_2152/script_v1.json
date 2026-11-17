@@ -1,0 +1,76 @@
+{
+  "titles": [
+    "GPT-5.6: Why 1.5M Tokens Matters",
+    "Your AI Is About to Remember Way More",
+    "GPT-5.6 Context Window Explained in 50s"
+  ],
+  "hook": "Your AI forgets things. A bigger context window fixes that.",
+  "narration": "Your AI forgets things. A bigger context window fixes that. Reports say OpenAI's GPT-5.6 could handle one and a half million tokens at once. A token is a small piece of a word. That's well over a thousand pages in a single chat. Imagine dropping in a whole codebase, a year of emails, or a stack of contracts, and asking questions about all of it. That means no more copy-pasting small chunks. Now, a caution. That number came from leaks and testing, so official specs may differ. Check OpenAI's docs before you build on it. Bigger memory doesn't mean perfect answers, either. Want AI news without the hype? Follow for more.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 7,
+      "narration": "Your AI forgets things. A bigger context window fixes that.",
+      "visual": "Chat window with text fading away",
+      "broll_query": "sad woman laptop",
+      "screen_text": "AI forgets. Bigger memory."
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 8,
+      "narration": "Reports say OpenAI's GPT-5.6 could handle one and a half million tokens at once.",
+      "visual": "Large number counting up",
+      "broll_query": "data network",
+      "screen_text": "1.5M tokens?"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 9,
+      "narration": "A token is a small piece of a word. That's well over a thousand pages in a single chat.",
+      "visual": "Stack of pages and books",
+      "broll_query": "stack books",
+      "screen_text": "Over 1,000 pages"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 12,
+      "narration": "Imagine dropping in a whole codebase, a year of emails, or a stack of contracts, and asking questions about all of it. That means no more copy-pasting small chunks.",
+      "visual": "Person working with large files",
+      "broll_query": "computer code",
+      "screen_text": "Ask about everything"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 11,
+      "narration": "Now, a caution. That number came from leaks and testing, so official specs may differ. Check OpenAI's docs before you build on it.",
+      "visual": "Warning, checking documents",
+      "broll_query": "cyber security",
+      "screen_text": "Not confirmed yet"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 9,
+      "narration": "Bigger memory doesn't mean perfect answers, either. Want AI news without the hype? Follow for more.",
+      "visual": "Person nodding at phone",
+      "broll_query": "smartphone scrolling",
+      "screen_text": "Follow for more"
+    }
+  ],
+  "cta": "Want AI news without the hype? Follow for more.",
+  "description": "Reports say OpenAI's GPT-5.6 may offer a 1.5 million token context window. Here's what that means for everyday users, and why the number isn't officially confirmed yet.",
+  "tags": [
+    "GPT-5.6",
+    "OpenAI",
+    "ChatGPT",
+    "context window",
+    "AI news",
+    "AI tools",
+    "tokens"
+  ],
+  "thumbnail_text": "1.5M Token Memory?",
+  "estimated_duration_seconds": 56,
+  "sources": [
+    "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context",
+    "https://borncity.com/news/gpt-5-6-openai-startet-mit-15-millionen-token-fenster/"
+  ]
+}
