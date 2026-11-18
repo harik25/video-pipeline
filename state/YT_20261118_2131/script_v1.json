@@ -1,0 +1,77 @@
+{
+  "titles": [
+    "ChatGPT Can Now Do Your Office Work For You",
+    "OpenAI Workspace Agents Explained in 50 Seconds",
+    "Automate Boring Tasks With ChatGPT Agents"
+  ],
+  "hook": "What if ChatGPT did your boring office work while you were asleep?",
+  "narration": "What if ChatGPT did your boring office work while you were asleep? OpenAI just launched workspace agents. They are AI helpers that live in the cloud, inside ChatGPT. You build one for your team. It can read Gmail, summarize Slack messages, and even fill in web forms for you. It can also run code to analyze data, then turn the results into a spreadsheet or slides. Set a schedule and it repeats the job automatically. Think of a weekly report that is ready before Monday coffee. And it asks for your approval before any high-impact action, so you stay in control. Workspace agents are available on ChatGPT Business, Enterprise and Edu plans. Which task would you hand over first? Follow for more AI automation tips.",
+  "scenes": [
+    {
+      "scene": 1,
+      "duration_seconds": 5,
+      "narration": "What if ChatGPT did your boring office work while you were asleep?",
+      "visual": "Tired office worker at a desk late at night, then sleeping person",
+      "broll_query": "sleeping office worker",
+      "screen_text": "Work while you sleep?"
+    },
+    {
+      "scene": 2,
+      "duration_seconds": 7,
+      "narration": "OpenAI just launched workspace agents. They are AI helpers that live in the cloud, inside ChatGPT.",
+      "visual": "Glowing cloud network over a city skyline",
+      "broll_query": "data network",
+      "screen_text": "Workspace Agents"
+    },
+    {
+      "scene": 3,
+      "duration_seconds": 8,
+      "narration": "You build one for your team. It can read Gmail, summarize Slack messages, and even fill in web forms for you.",
+      "visual": "Team of colleagues working at laptops, typing",
+      "broll_query": "typing laptop",
+      "screen_text": "Email, chat, web forms"
+    },
+    {
+      "scene": 4,
+      "duration_seconds": 7,
+      "narration": "It can also run code to analyze data, then turn the results into a spreadsheet or slides.",
+      "visual": "Code scrolling on a monitor, then charts",
+      "broll_query": "computer code",
+      "screen_text": "Data to slides"
+    },
+    {
+      "scene": 5,
+      "duration_seconds": 8,
+      "narration": "Set a schedule and it repeats the job automatically. Think of a weekly report that is ready before Monday coffee.",
+      "visual": "Person sipping coffee at a desk in the morning",
+      "broll_query": "morning coffee office",
+      "screen_text": "Runs on a schedule"
+    },
+    {
+      "scene": 6,
+      "duration_seconds": 7,
+      "narration": "And it asks for your approval before any high-impact action, so you stay in control.",
+      "visual": "Manager reviewing and approving on a tablet",
+      "broll_query": "office meeting",
+      "screen_text": "You approve big actions"
+    },
+    {
+      "scene": 7,
+      "duration_seconds": 8,
+      "narration": "Workspace agents are available on ChatGPT Business, Enterprise and Edu plans. Which task would you hand over first? Follow for more AI automation tips.",
+      "visual": "Person smiling at laptop in a cafe",
+      "broll_query": "woman laptop cafe",
+      "screen_text": "Which task first?"
+    }
+  ],
+  "cta": "Which task would you hand over first? Follow for more AI automation tips.",
+  "description": "OpenAI's workspace agents are cloud-based AI agents inside ChatGPT that can read Gmail, summarize Slack, fill in web forms, analyze data and run on a schedule. See what they do and who can use them today.",
+  "tags": ["OpenAI", "ChatGPT", "workspace agents", "AI automation", "AI agents", "productivity", "AI tools", "shorts"],
+  "thumbnail_text": "ChatGPT Does Your Work",
+  "estimated_duration_seconds": 50,
+  "sources": [
+    "https://letsdatascience.com/news/openai-deploys-workspace-agents-to-automate-business-tasks-3e66919e",
+    "https://openai.com/index/introducing-workspace-agents-in-chatgpt/",
+    "https://www.neowin.net/news/openai-launches-autonomous-workspace-agents-in-chatgpt/"
+  ]
+}

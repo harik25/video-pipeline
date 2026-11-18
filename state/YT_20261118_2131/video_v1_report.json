@@ -1,0 +1,66 @@
+{
+  "duration": 55.7,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 19.8,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "sleeping office worker",
+      "id": 4737,
+      "url": "https://pixabay.com/videos/id-4737/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "data network",
+      "id": 14900,
+      "url": "https://pixabay.com/videos/id-14900/",
+      "author": "cipnt"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "typing laptop",
+      "id": 10822,
+      "url": "https://pixabay.com/videos/id-10822/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "computer code",
+      "id": 847,
+      "url": "https://pixabay.com/videos/id-847/",
+      "author": "geralt"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "morning coffee office",
+      "id": 38057,
+      "url": "https://pixabay.com/videos/id-38057/",
+      "author": "Engin_Akyurt"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "office meeting",
+      "id": 2340,
+      "url": "https://pixabay.com/videos/id-2340/",
+      "author": "Life-Of-Vids"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "woman laptop cafe",
+      "id": 47158,
+      "url": "https://pixabay.com/videos/id-47158/",
+      "author": "Engin_Akyurt"
+    }
+  ],
+  "warnings": []
+}

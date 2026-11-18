@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261118_2131",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "What if ChatGPT did your boring office work while you were asleep?",
+      "screen_text": "Work while you sleep?",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "sleeping office worker"
+    },
+    {
+      "scene": 2,
+      "narration": "OpenAI just launched workspace agents. They are AI helpers that live in the cloud, inside ChatGPT.",
+      "screen_text": "Workspace Agents",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "data network"
+    },
+    {
+      "scene": 3,
+      "narration": "You build one for your team. It can read Gmail, summarize Slack messages, and even fill in web forms for you.",
+      "screen_text": "Email, chat, web forms",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "typing laptop"
+    },
+    {
+      "scene": 4,
+      "narration": "It can also run code to analyze data, then turn the results into a spreadsheet or slides.",
+      "screen_text": "Data to slides",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "computer code"
+    },
+    {
+      "scene": 5,
+      "narration": "Set a schedule and it repeats the job automatically. Think of a weekly report that is ready before Monday coffee.",
+      "screen_text": "Runs on a schedule",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "morning coffee office"
+    },
+    {
+      "scene": 6,
+      "narration": "And it asks for your approval before any high-impact action, so you stay in control.",
+      "screen_text": "You approve big actions",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 7,
+      "narration": "Workspace agents are available on ChatGPT Business, Enterprise and Edu plans. Which task would you hand over first? Follow for more AI automation tips.",
+      "screen_text": "Which task first?",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "woman laptop cafe"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}

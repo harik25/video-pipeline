@@ -1,12 +1,12 @@
 {
-  "video_id": "YT_20261117_2152",
+  "video_id": "YT_20261118_2131",
   "topic": {
     "rank": 1,
-    "title": "OpenAI GPT-5.6 and 1.5M token context",
-    "angle": "Explain what a 1.5M-token context window means for everyday users and what GPT-5.6 changes.",
+    "title": "OpenAI Workspace Agents automate business tasks",
+    "angle": "Show how OpenAI's workspace agents can take over repetitive office work, and what beginners can try today.",
     "potential": "High",
     "freshness": "High",
-    "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"
+    "source": "https://letsdatascience.com/news/openai-deploys-workspace-agents-to-automate-business-tasks-3e66919e"
   },
   "status": "VIDEO_APPROVED",
   "approved_script_version": 1,

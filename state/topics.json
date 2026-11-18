@@ -1,9 +1,44 @@
 {
   "topics": [
-    {"rank": 1, "title": "OpenAI GPT-5.6 and 1.5M token context", "angle": "Explain what a 1.5M-token context window means for everyday users and what GPT-5.6 changes.", "potential": "High", "freshness": "High", "source": "https://neuronfeed.com/news/openai-prepares-gpt-5-6-launch-for-next-week-with-1-5m-token-context"},
-    {"rank": 2, "title": "Grok 4.8 finishes pre-training", "angle": "Musk says Grok 4.8 soft-launches within days; what to expect and how it compares to Grok 4.7.", "potential": "High", "freshness": "High", "source": "https://for.you.com/posts/grok-4-6-debuts-as-nvidia-google-push-new-ai-models-c41d4da1"},
-    {"rank": 3, "title": "Databricks Genie: autonomous AI coworker", "angle": "Show how an AI coworker can take over enterprise tasks and what it means for professionals.", "potential": "Medium", "freshness": "High", "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-12-2026"},
-    {"rank": 4, "title": "Mistral Studio Managed Agents and Apps", "angle": "Mistral now lets you build and host agents with Workflows generally available; a quick look for builders.", "potential": "Medium", "freshness": "High", "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"},
-    {"rank": 5, "title": "Approve AI agent actions from your phone", "angle": "DigitalOcean's Cuttlefish iPhone app lets you watch agents live and approve or stop tool calls.", "potential": "Medium", "freshness": "Medium", "source": "https://aiagentstore.ai/ai-agent-news/daily/2026-11-12"}
+    {
+      "rank": 1,
+      "title": "OpenAI Workspace Agents automate business tasks",
+      "angle": "Show how OpenAI's workspace agents can take over repetitive office work, and what beginners can try today.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://letsdatascience.com/news/openai-deploys-workspace-agents-to-automate-business-tasks-3e66919e"
+    },
+    {
+      "rank": 2,
+      "title": "Databricks Genie: an autonomous AI coworker",
+      "angle": "Explain in 45 seconds what an AI coworker does differently from a chatbot, using Databricks Genie as the example.",
+      "potential": "High",
+      "freshness": "High",
+      "source": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-12-2026"
+    },
+    {
+      "rank": 3,
+      "title": "Grok 4.8 reportedly finishing pre-training",
+      "angle": "Quick rundown of the Grok 4.8 reports and the invisible watermark now added to Grok API text, flagged as unconfirmed.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://thesequence.substack.com/p/the-sequence-radar-849-last-week"
+    },
+    {
+      "rank": 4,
+      "title": "Mistral Managed Agents and Apps in public preview",
+      "angle": "Show how Mistral Studio now lets you build and host agents without coding your own infrastructure.",
+      "potential": "Medium",
+      "freshness": "High",
+      "source": "https://blog.mean.ceo/ai-agents-news-november-2026/"
+    },
+    {
+      "rank": 5,
+      "title": "November 2026 AI model release roundup (Kimi K3.1 Pro, SWE-2 Flash)",
+      "angle": "Fast list of this month's new models and which ones matter for coders and everyday users.",
+      "potential": "Medium",
+      "freshness": "Medium",
+      "source": "https://thursdai.news/releases/2026-11"
+    }
   ]
 }
