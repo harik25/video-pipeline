@@ -1,0 +1,24 @@
+{
+  "titles": ["The AI Developer That Never Clocks Out", "Devin Bots Explained in 50 Seconds", "Cognition's New AI Runs Projects for Weeks"],
+  "hook": "What if your AI developer never clocked out?",
+  "narration": "What if your AI developer never clocked out? Cognition just launched Devin Bots. Each Bot is a persistent AI agent that remembers your project. Most AI coding tools handle one short task, then move on. Devin Bots can run a project for days, or even weeks. It splits a big project into smaller pieces. Then it hands each piece to its own Devin to work on. Think of it as a project manager made of software. You set the goal. The Bots keep the work moving. For developers, that means less babysitting. For non-coders, it's a step closer to describing an app and getting one. Want more AI tool news in under a minute? Follow for more.",
+  "scenes": [
+    {"scene": 1, "duration_seconds": 5, "narration": "What if your AI developer never clocked out?", "visual": "Programmer working late at night at a glowing screen", "broll_query": "night coding", "screen_text": "AI that never clocks out"},
+    {"scene": 2, "duration_seconds": 7, "narration": "Cognition just launched Devin Bots. Each Bot is a persistent AI agent that remembers your project.", "visual": "Futuristic robot head with glowing circuits", "broll_query": "robot head", "screen_text": "Devin Bots just launched"},
+    {"scene": 3, "duration_seconds": 9, "narration": "Most AI coding tools handle one short task, then move on. Devin Bots can run a project for days, or even weeks.", "visual": "Calendar pages flipping, time passing", "broll_query": "calendar time lapse", "screen_text": "Days. Even weeks."},
+    {"scene": 4, "duration_seconds": 8, "narration": "It splits a big project into smaller pieces. Then it hands each piece to its own Devin to work on.", "visual": "Puzzle pieces being assembled", "broll_query": "puzzle pieces", "screen_text": "Big project, small pieces"},
+    {"scene": 5, "duration_seconds": 8, "narration": "Think of it as a project manager made of software. You set the goal. The Bots keep the work moving.", "visual": "Team meeting with manager at a whiteboard", "broll_query": "office meeting", "screen_text": "Software project manager"},
+    {"scene": 6, "duration_seconds": 7, "narration": "For developers, that means less babysitting. For non-coders, it's a step closer to describing an app and getting one.", "visual": "Woman using laptop in a cafe", "broll_query": "woman laptop cafe", "screen_text": "Describe it. Get it built."},
+    {"scene": 7, "duration_seconds": 6, "narration": "Want more AI tool news in under a minute? Follow for more.", "visual": "Smartphone scrolling a feed", "broll_query": "smartphone scrolling", "screen_text": "Follow for more"}
+  ],
+  "cta": "Want more AI tool news in under a minute? Follow for more.",
+  "description": "Cognition launched Devin Bots on November 17, 2026: persistent AI agents with memory that split big software projects into pieces and assign them to individual Devin instances, running for days or weeks. Here's what that means for developers and non-coders.",
+  "tags": ["Devin", "Cognition", "Devin Bots", "AI agents", "AI coding", "software engineering", "automation", "AI tools", "shorts"],
+  "thumbnail_text": "AI Dev Never Sleeps",
+  "estimated_duration_seconds": 50,
+  "sources": [
+    "https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/",
+    "https://cryptobriefing.com/cognition-launches-devin-bots-ai-coding/",
+    "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-17-2026"
+  ]
+}

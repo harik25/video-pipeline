@@ -1,0 +1,66 @@
+{
+  "duration": 51.8,
+  "resolution": "1080x1920",
+  "voice": "en-US-AriaNeural",
+  "size_mb": 19.2,
+  "music": null,
+  "clips": [
+    {
+      "scene": 1,
+      "source": "pixabay",
+      "query": "night coding",
+      "id": 348042,
+      "url": "https://pixabay.com/videos/id-348042/",
+      "author": "doktorkleinmusic"
+    },
+    {
+      "scene": 2,
+      "source": "pixabay",
+      "query": "robot head",
+      "id": 208682,
+      "url": "https://pixabay.com/videos/id-208682/",
+      "author": "NickyPe"
+    },
+    {
+      "scene": 3,
+      "source": "pixabay",
+      "query": "calendar time lapse",
+      "id": 3019,
+      "url": "https://pixabay.com/videos/id-3019/",
+      "author": "josemdelaa"
+    },
+    {
+      "scene": 4,
+      "source": "pixabay",
+      "query": "puzzle pieces",
+      "id": 132,
+      "url": "https://pixabay.com/videos/id-132/",
+      "author": "Coverr-Free-Footage"
+    },
+    {
+      "scene": 5,
+      "source": "pixabay",
+      "query": "office meeting",
+      "id": 2340,
+      "url": "https://pixabay.com/videos/id-2340/",
+      "author": "Life-Of-Vids"
+    },
+    {
+      "scene": 6,
+      "source": "pixabay",
+      "query": "woman laptop cafe",
+      "id": 47158,
+      "url": "https://pixabay.com/videos/id-47158/",
+      "author": "Engin_Akyurt"
+    },
+    {
+      "scene": 7,
+      "source": "pixabay",
+      "query": "smartphone scrolling",
+      "id": 375632,
+      "url": "https://pixabay.com/videos/id-375632/",
+      "author": "flutie8211"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,81 @@
+{
+  "video_id": "YT_20261119_2143",
+  "script_version": 1,
+  "voice": "en-US-AriaNeural",
+  "rate": "+0%",
+  "font_scale": 1.0,
+  "scenes": [
+    {
+      "scene": 1,
+      "narration": "What if your AI developer never clocked out?",
+      "screen_text": "AI that never clocks out",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "night coding"
+    },
+    {
+      "scene": 2,
+      "narration": "Cognition just launched Devin Bots. Each Bot is a persistent AI agent that remembers your project.",
+      "screen_text": "Devin Bots just launched",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "robot head"
+    },
+    {
+      "scene": 3,
+      "narration": "Most AI coding tools handle one short task, then move on. Devin Bots can run a project for days, or even weeks.",
+      "screen_text": "Days. Even weeks.",
+      "bg": [
+        "#052e16",
+        "#16a34a"
+      ],
+      "broll_query": "calendar time lapse"
+    },
+    {
+      "scene": 4,
+      "narration": "It splits a big project into smaller pieces. Then it hands each piece to its own Devin to work on.",
+      "screen_text": "Big project, small pieces",
+      "bg": [
+        "#431407",
+        "#ea580c"
+      ],
+      "broll_query": "puzzle pieces"
+    },
+    {
+      "scene": 5,
+      "narration": "Think of it as a project manager made of software. You set the goal. The Bots keep the work moving.",
+      "screen_text": "Software project manager",
+      "bg": [
+        "#0c4a6e",
+        "#0891b2"
+      ],
+      "broll_query": "office meeting"
+    },
+    {
+      "scene": 6,
+      "narration": "For developers, that means less babysitting. For non-coders, it's a step closer to describing an app and getting one.",
+      "screen_text": "Describe it. Get it built.",
+      "bg": [
+        "#0f172a",
+        "#1d4ed8"
+      ],
+      "broll_query": "woman laptop cafe"
+    },
+    {
+      "scene": 7,
+      "narration": "Want more AI tool news in under a minute? Follow for more.",
+      "screen_text": "Follow for more",
+      "bg": [
+        "#1e1b4b",
+        "#7c3aed"
+      ],
+      "broll_query": "smartphone scrolling"
+    }
+  ],
+  "music_volume": 0.12,
+  "show_headline": true
+}
