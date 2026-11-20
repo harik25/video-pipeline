@@ -3,10 +3,10 @@ name: Fully Auto (daily Short)
 # Research -> pick #1 -> script -> video -> YouTube, with no manual approvals.
 # Uses the same agents and prompts as the manual workflows, which keep working.
 
-on:
-  schedule:
+#on:
+  #schedule:
    #cron: "30 13 * * *"   # 13:30 UTC = 7:00 PM IST
-  workflow_dispatch:
+  #workflow_dispatch:
 
 permissions:
   contents: write
